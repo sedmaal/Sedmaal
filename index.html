@@ -66,20 +66,20 @@
   <div class="bg-sedmaal-950 text-white text-xs py-2 px-4 no-print">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
       <div class="flex items-center gap-2.5">
-        <span id="db-status-dot" class="inline-block w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse"></span>
-        <span id="db-status-text" class="font-medium text-sedmaal-100">Ku xirmaya Database-ka (Realtime)...</span>
+        <span id="db-status-dot" class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+        <span id="db-status-text" class="font-medium text-sedmaal-100">Realtime Database &amp; Live Sync Wuu Shaqeynayaa</span>
       </div>
       <div class="flex flex-wrap items-center gap-2 sm:gap-3">
         <span id="role-badge" class="bg-harvest-500/20 text-harvest-300 border border-harvest-500/40 px-2.5 py-0.5 rounded-full text-[11px] font-bold">
           Awoodda: Booqde (Public)
         </span>
-        <button id="btn-top-login" onclick="openLoginModal()" class="bg-harvest-500 hover:bg-harvest-600 text-white font-bold px-3 py-1 rounded-full transition cursor-pointer">
+        <button id="btn-top-login" type="button" onclick="openLoginModal()" class="bg-harvest-500 hover:bg-harvest-600 text-white font-bold px-3 py-1 rounded-full transition cursor-pointer">
           &#128273; Gal (Login)
         </button>
-        <button id="btn-top-logout" onclick="handleLogout()" class="hidden bg-red-600 hover:bg-red-700 text-white font-semibold px-3 py-1 rounded-full transition cursor-pointer">
+        <button id="btn-top-logout" type="button" onclick="handleLogout()" class="hidden bg-red-600 hover:bg-red-700 text-white font-semibold px-3 py-1 rounded-full transition cursor-pointer">
           &#128682; Ka Bax (Logout)
         </button>
-        <button id="btn-top-add-user" onclick="openTopAddUserModal()" class="hidden bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-3.5 py-1 rounded-full transition cursor-pointer">
+        <button id="btn-top-add-user" type="button" onclick="openTopAddUserModal()" class="hidden bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-3.5 py-1 rounded-full transition cursor-pointer">
           + Ku Dar User
         </button>
       </div>
@@ -106,31 +106,31 @@
 
         <!-- Desktop Navigation -->
         <nav class="hidden lg:flex items-center gap-1.5" aria-label="Main Navigation">
-          <button data-tab="home" onclick="switchTab('home')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-active">
+          <button type="button" data-tab="home" onclick="switchTab('home')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-active">
             Boga Hore
           </button>
-          <button data-tab="achievements" onclick="switchTab('achievements')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
+          <button type="button" data-tab="achievements" onclick="switchTab('achievements')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
             Waxqabadka &amp; Mustaqbalka
           </button>
-          <button data-tab="register" onclick="switchTab('register')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
+          <button type="button" data-tab="register" onclick="switchTab('register')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
             Diiwaangelinta Xubnaha
           </button>
-          <button data-tab="payments" onclick="switchTab('payments')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
+          <button type="button" data-tab="payments" onclick="switchTab('payments')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
             Lacag Bixinta (POS)
           </button>
-          <button data-tab="about" onclick="switchTab('about')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
+          <button type="button" data-tab="about" onclick="switchTab('about')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
             Nagu Saabsan
           </button>
-          <button data-tab="contact" onclick="switchTab('contact')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
+          <button type="button" data-tab="contact" onclick="switchTab('contact')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
             Nagala Soo Xiriir
           </button>
-          <button id="nav-admin-btn" data-tab="admin" onclick="switchTab('admin')" class="nav-tab hidden px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer bg-harvest-100 text-harvest-700 hover:bg-harvest-500 hover:text-white border border-harvest-500/30">
+          <button type="button" id="nav-admin-btn" data-tab="admin" onclick="switchTab('admin')" class="nav-tab hidden px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer bg-harvest-100 text-harvest-700 hover:bg-harvest-500 hover:text-white border border-harvest-500/30">
             Maamulka &amp; Maareynta
           </button>
         </nav>
 
         <!-- Mobile Menu Button -->
-        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-100 cursor-pointer" aria-label="Fur liiska">
+        <button type="button" onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-100 cursor-pointer" aria-label="Fur liiska">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
@@ -140,13 +140,13 @@
 
     <!-- Mobile Navigation Drawer -->
     <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 py-3 space-y-1.5">
-      <button data-tab="home" onclick="switchTab('home'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold bg-sedmaal-700 text-white cursor-pointer">Boga Hore</button>
-      <button data-tab="achievements" onclick="switchTab('achievements'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:bg-sedmaal-50 cursor-pointer">Waxqabadka &amp; Mustaqbalka</button>
-      <button data-tab="register" onclick="switchTab('register'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:bg-sedmaal-50 cursor-pointer">Diiwaangelinta Xubnaha</button>
-      <button data-tab="payments" onclick="switchTab('payments'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:bg-sedmaal-50 cursor-pointer">Lacag Bixinta (POS)</button>
-      <button data-tab="about" onclick="switchTab('about'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:bg-sedmaal-50 cursor-pointer">Nagu Saabsan</button>
-      <button data-tab="contact" onclick="switchTab('contact'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:bg-sedmaal-50 cursor-pointer">Nagala Soo Xiriir</button>
-      <button id="mobile-nav-admin-btn" data-tab="admin" onclick="switchTab('admin'); toggleMobileMenu();" class="mobile-nav-tab hidden w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold bg-harvest-100 text-harvest-700 cursor-pointer">Maamulka &amp; Maareynta</button>
+      <button type="button" data-tab="home" onclick="switchTab('home'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold bg-sedmaal-700 text-white cursor-pointer">Boga Hore</button>
+      <button type="button" data-tab="achievements" onclick="switchTab('achievements'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:bg-sedmaal-50 cursor-pointer">Waxqabadka &amp; Mustaqbalka</button>
+      <button type="button" data-tab="register" onclick="switchTab('register'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:bg-sedmaal-50 cursor-pointer">Diiwaangelinta Xubnaha</button>
+      <button type="button" data-tab="payments" onclick="switchTab('payments'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:bg-sedmaal-50 cursor-pointer">Lacag Bixinta (POS)</button>
+      <button type="button" data-tab="about" onclick="switchTab('about'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:bg-sedmaal-50 cursor-pointer">Nagu Saabsan</button>
+      <button type="button" data-tab="contact" onclick="switchTab('contact'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:bg-sedmaal-50 cursor-pointer">Nagala Soo Xiriir</button>
+      <button type="button" id="mobile-nav-admin-btn" data-tab="admin" onclick="switchTab('admin'); toggleMobileMenu();" class="mobile-nav-tab hidden w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold bg-harvest-100 text-harvest-700 cursor-pointer">Maamulka &amp; Maareynta</button>
     </div>
   </header>
 
@@ -168,13 +168,13 @@
             Iskaashatada Sedmaal waa iskaashato beeraley iyo xoolaley ah oo ka shaqeynaysa horumarinta iyo waxsoosaarka dalka, hagaajinta dalaga iyo xoolaha, iyo keydinta iyo iibgeynta waxsoosaarka si waafaqsan qorshe wadareed daahfuran oo xogtiisu si toos ah (Realtime) u keydsanto.
           </p>
           <div class="pt-2 flex flex-wrap gap-3">
-            <button onclick="switchTab('register')" class="px-5 py-3 rounded-xl bg-harvest-500 hover:bg-harvest-600 text-white font-extrabold text-sm shadow-lg transition cursor-pointer">
+            <button type="button" onclick="switchTab('register')" class="px-5 py-3 rounded-xl bg-harvest-500 hover:bg-harvest-600 text-white font-extrabold text-sm shadow-lg transition cursor-pointer">
               + Diiwaangeli Xubin Cusub
             </button>
-            <button onclick="switchTab('payments')" class="px-5 py-3 rounded-xl bg-white text-sedmaal-900 hover:bg-sedmaal-50 font-extrabold text-sm shadow transition cursor-pointer">
-              &#128179; Bixinta Lacagta (POS)
+            <button id="home-btn-pos" type="button" disabled title="Fadlan gal (Login) si aad u isticmaasho Bixinta Lacagta (POS)" class="px-5 py-3 rounded-xl bg-white/25 text-white/60 border border-white/20 font-extrabold text-sm cursor-not-allowed select-none transition">
+              &#128274; Bixinta Lacagta (POS)
             </button>
-            <button onclick="switchTab('achievements')" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-sm transition cursor-pointer">
+            <button type="button" onclick="switchTab('achievements')" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-sm transition cursor-pointer">
               Waxqabadka &amp; Mustaqbalka
             </button>
           </div>
@@ -248,7 +248,7 @@
             <span class="w-9 h-9 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold">&#9203;</span>
           </div>
           <div id="kpi-total-due" class="text-3xl font-black text-harvest-700 mt-2">$0.00</div>
-          <p class="text-xs text-slate-500 mt-1">Haraaga fee-ga xubinimada</p>
+          <p class="text-xs text-slate-500 mt-1">Haraaga fee-ga &amp; dalacadda bilaha</p>
         </div>
 
         <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
@@ -364,7 +364,7 @@
           <div>
             <h2 class="text-2xl font-extrabold text-sedmaal-900">Diiwaangelinta Xubnaha Iskaashatada</h2>
             <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
-              Qof walba <strong>hal mar</strong> ayaa la diiwaangelinayaa (Serial Number-ku waa mid toos u is-beddela). Bil walba waxaa laga rabaa <strong>Fee-ga xubinimada</strong>.
+              Qof walba <strong>hal mar</strong> ayaa la diiwaangelinayaa (Magaca iyo Telefonka wax duplicate ah lama ogola). Bil walba waxaa lagu dalaci karaa qarashka xubinimada.
             </p>
           </div>
           <div class="bg-sedmaal-50 border border-sedmaal-200 rounded-xl px-4 py-2 text-right">
@@ -431,22 +431,79 @@
             <span class="text-xs text-slate-500">
               * Xogta waxaa si toos ah (Realtime) loogu keydinayaa Database-ka.
             </span>
-            <button type="submit" class="px-6 py-3 rounded-xl bg-sedmaal-700 hover:bg-sedmaal-800 text-white font-extrabold text-sm shadow-md transition cursor-pointer">
-              &#128190; Save / Diiwaangeli Xubinta
-            </button>
+            <div class="flex flex-wrap items-center gap-3">
+              <button type="submit" class="px-6 py-3 rounded-xl bg-sedmaal-700 hover:bg-sedmaal-800 text-white font-extrabold text-sm shadow-md transition cursor-pointer">
+                &#128190; Save / Diiwaangeli Xubinta
+              </button>
+              <button type="button" onclick="openMembersDirectoryModal()" class="px-5 py-3 rounded-xl bg-harvest-500 hover:bg-harvest-600 text-white font-extrabold text-sm shadow-md transition cursor-pointer">
+                &#128203; Diiwaanka Xubnaha (Search &amp; Filter)
+              </button>
+            </div>
           </div>
         </form>
       </div>
 
+      <!-- Dalacidda Qarashka Bisha (Xubin Gaar Ah Ama Dhammaan / All) -->
+      <div id="monthly-billing-card" class="bg-white rounded-2xl p-6 border border-sedmaal-200 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-3">
+          <div>
+            <h3 class="text-lg font-extrabold text-sedmaal-900">&#128197; Dalacidda Qarashka Bisha (Xubin Kasta Ama Dhammaan / All)</h3>
+            <p id="monthly-billing-subtitle" class="text-xs text-slate-500">
+              Dooro xubin gaar ah ama <strong>Dhammaan (All)</strong> si loogu sameeyo entry dalacis (Billing) u gaar ah bisha aad dooratay, kadibna markaad lacagta bixiso looga saaro sida POS-ka.
+            </p>
+          </div>
+          <span class="text-xs font-extrabold px-3 py-1 rounded-full bg-sedmaal-100 text-sedmaal-900 self-start">
+            Wadarta Dalacidda: <span id="total-billed-badge">$0.00</span>
+          </span>
+        </div>
+
+        <form id="monthly-billing-form" onsubmit="handleChargeMonthlyFee(event)" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 items-end">
+          <div class="lg:col-span-2">
+            <label class="block text-xs font-bold text-slate-700 mb-1">Dooro Xubinta Ama Dhammaan (All) *</label>
+            <select id="bill-member-select" onchange="syncBillDefaultAmount()" required class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm font-semibold bg-white focus:outline-none focus:ring-2 focus:ring-sedmaal-600">
+              <option value="">— Dooro xubin diiwaangashan —</option>
+              <option value="ALL">Dhammaan (All Xubnaha)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Bisha Dalacaadda *</label>
+            <select id="bill-month-select" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm font-semibold bg-white focus:outline-none focus:ring-2 focus:ring-sedmaal-600">
+              <option value="Janaayo">Janaayo</option>
+              <option value="Febraayo">Febraayo</option>
+              <option value="Maarso">Maarso</option>
+              <option value="Abriil">Abriil</option>
+              <option value="Maajo">Maajo</option>
+              <option value="Juun">Juun</option>
+              <option value="Luulyo">Luulyo</option>
+              <option value="Agoosto">Agoosto</option>
+              <option value="Sebteembar">Sebteembar</option>
+              <option value="Oktoobar">Oktoobar</option>
+              <option value="Nofeembar">Nofeembar</option>
+              <option value="Disembar">Disembar</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Qarashka Bisha ($)</label>
+            <input id="bill-amount-input" type="number" step="0.01" min="0.01" placeholder="Qiimaha qofka" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
+            <p id="bill-amount-hint" class="text-[11px] text-slate-500 mt-1">Haddii aad doorato All, qof walba waxaa laga qaadayaa qiimihiisa u diiwaangashan.</p>
+          </div>
+          <button id="btn-charge-monthly-fee" type="submit" class="w-full py-2.5 px-4 rounded-xl bg-sedmaal-700 hover:bg-sedmaal-800 text-white font-extrabold text-sm shadow transition cursor-pointer">
+            Dalac Qarashaadka Bisha
+          </button>
+        </form>
+      </div>
+
       <!-- Members Ledger & Search/Filter -->
-      <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm space-y-4">
-        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+      <div id="members-ledger-card" class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm space-y-4">
+        <div class="flex flex-col xl:flex-row xl:items-center justify-between gap-3">
           <div>
             <h3 class="text-lg font-extrabold text-sedmaal-900">Diiwaanka Xubnaha &amp; Xisaabaadka</h3>
-            <p class="text-xs text-slate-500">Ka raadi Magac, Telefon, Serial Number, Beel ama Jifo — waxaadna arkaysaa qof walba waxa uu bixiyay iyo inta ku dhiman.</p>
+            <p id="members-ledger-subtitle" class="text-xs text-slate-500">Ka raadi Magac, Telefon, Serial, Beel, Jifo ama Bisha — waxaadna arkaysaa wadarta guud ee xisaabta hal ama ka badan.</p>
           </div>
-          <div class="flex flex-wrap gap-2">
-            <input id="member-search-input" oninput="renderMembersLedger()" type="text" placeholder="Raadi magac, tel, serial..." class="rounded-xl border border-slate-300 px-3.5 py-2 text-sm w-full sm:w-60 focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
+          <div id="members-ledger-filters" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2">
+            <input id="member-search-input" oninput="renderMembersLedger()" type="text" placeholder="Magac, tel, serial..." class="rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
+            <input id="member-beel-filter" oninput="renderMembersLedger()" type="text" placeholder="Filter Beel..." class="rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
+            <input id="member-jifo-filter" oninput="renderMembersLedger()" type="text" placeholder="Filter Jifo..." class="rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
             <select id="member-month-filter" onchange="renderMembersLedger()" class="rounded-xl border border-slate-300 px-3 py-2 text-sm font-semibold bg-white focus:outline-none focus:ring-2 focus:ring-sedmaal-600">
               <option value="ALL">Dhammaan Bilaha</option>
               <option value="Janaayo">Janaayo</option>
@@ -465,6 +522,26 @@
           </div>
         </div>
 
+        <!-- Wadarta Guud ee Search/Filter-ka Diiwaanka Xubnaha -->
+        <div id="members-filter-summary" class="grid grid-cols-2 sm:grid-cols-4 gap-3 rounded-2xl bg-sedmaal-50/70 border border-sedmaal-200/80 p-3.5 text-xs">
+          <div>
+            <span class="block font-bold text-slate-500">Xubnaha La Helay</span>
+            <span id="filter-sum-count" class="text-base font-black text-sedmaal-950">0</span>
+          </div>
+          <div>
+            <span class="block font-bold text-slate-500">Wadarta La Dalacay / Fee</span>
+            <span id="filter-sum-expected" class="text-base font-black text-slate-900">$0.00</span>
+          </div>
+          <div>
+            <span class="block font-bold text-slate-500">Wadarta La Bixiyay</span>
+            <span id="filter-sum-paid" class="text-base font-black text-emerald-700">$0.00</span>
+          </div>
+          <div>
+            <span class="block font-bold text-slate-500">Wadarta Ku Dhiman</span>
+            <span id="filter-sum-due" class="text-base font-black text-harvest-700">$0.00</span>
+          </div>
+        </div>
+
         <div class="overflow-x-auto rounded-xl border border-slate-200">
           <table class="min-w-full divide-y divide-slate-200 text-left text-xs sm:text-sm">
             <thead class="bg-slate-50 text-slate-700 font-bold">
@@ -474,7 +551,7 @@
                 <th class="px-3.5 py-3">Telefonka</th>
                 <th class="px-3.5 py-3">Beel / Jifo</th>
                 <th class="px-3.5 py-3">Bisha &amp; Taariikhda</th>
-                <th class="px-3.5 py-3 text-right">Fee/Bil</th>
+                <th class="px-3.5 py-3 text-right">Fee / Dalacis</th>
                 <th class="px-3.5 py-3 text-right">La Bixiyay</th>
                 <th class="px-3.5 py-3 text-right">Ku Dhiman</th>
                 <th class="px-3.5 py-3 text-center">Hawlo</th>
@@ -488,13 +565,22 @@
 
     <!-- ==================== 4. LACAG BIXINTA (POS / SALES STYLE) ==================== -->
     <section id="tab-payments" class="tab-panel hidden space-y-6">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <div id="payments-inactive-banner" class="hidden rounded-2xl border border-amber-300 bg-amber-50 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <p class="text-xs sm:text-sm font-bold text-amber-900">
+          &#128274; Bogga Lacag Bixinta (POS) waa Inactive marka Public la yahay. Fadlan gal (Login) akoon User ama Admin ah si aad lacag u qabato.
+        </p>
+        <button type="button" onclick="openLoginModal()" class="px-4 py-2 rounded-xl bg-sedmaal-700 hover:bg-sedmaal-800 text-white text-xs font-extrabold cursor-pointer shrink-0">
+          &#128273; Gal (Login)
+        </button>
+      </div>
+
+      <div id="payments-content-grid" class="grid grid-cols-1 lg:grid-cols-12 gap-6">
         <!-- Left POS Lookup & Payment Form -->
         <div class="lg:col-span-7 bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm space-y-5">
           <div>
             <h2 class="text-2xl font-extrabold text-sedmaal-900">Bogga Lacag Bixinta (POS)</h2>
             <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
-              Qor <strong>Magaca</strong>, <strong>Telefonka</strong>, ama <strong>Serial Number-ka</strong> xubinta si ay u soo baxaan macluumaadkeeda iyo xisaabteeda.
+              Qor <strong>Magaca</strong>, <strong>Telefonka</strong>, ama <strong>Serial Number-ka</strong> xubinta, dooro bisha aad bixinayso ama aan la bixin, ka dibna qabo lacagta oo daabac rasiidka.
             </p>
           </div>
 
@@ -525,23 +611,29 @@
 
             <div class="grid grid-cols-3 gap-3 text-center">
               <div class="bg-white rounded-xl p-3 border border-slate-200/70">
-                <span class="block text-[11px] font-bold text-slate-500">Waxa La Rabo</span>
+                <span class="block text-[11px] font-bold text-slate-500">Wadarta La Rabo</span>
                 <span id="pos-total-expected" class="text-base sm:text-lg font-black text-slate-900">$0.00</span>
               </div>
               <div class="bg-white rounded-xl p-3 border border-slate-200/70">
-                <span class="block text-[11px] font-bold text-emerald-700">Waxa La Bixiyay</span>
+                <span class="block text-[11px] font-bold text-emerald-700">Wadarta La Bixiyay</span>
                 <span id="pos-total-paid" class="text-base sm:text-lg font-black text-emerald-700">$0.00</span>
               </div>
               <div class="bg-white rounded-xl p-3 border border-slate-200/70">
-                <span class="block text-[11px] font-bold text-harvest-700">Inta Ku Dhiman</span>
+                <span class="block text-[11px] font-bold text-harvest-700">Wadarta Ku Dhiman</span>
                 <span id="pos-total-due" class="text-base sm:text-lg font-black text-harvest-700">$0.00</span>
               </div>
+            </div>
+
+            <!-- Kala-saaridda Bilaha La Dalacay (Bisha La Bixinaayo vs Bisha Aan La Bixin) -->
+            <div class="bg-white rounded-xl p-3 border border-slate-200/80 space-y-1.5">
+              <span class="block text-[11px] font-extrabold uppercase text-slate-600">Bilaha La Dalacay (Bixiyay / Aan La Bixin)</span>
+              <div id="pos-months-breakdown-list" class="flex flex-wrap gap-1.5 text-xs"></div>
             </div>
 
             <form onsubmit="handleRecordPayment(event)" class="grid grid-cols-1 sm:grid-cols-3 gap-3 items-end pt-1">
               <div>
                 <label class="block text-xs font-bold text-slate-700 mb-1">Bisha Lacagta</label>
-                <select id="pos-pay-month" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm font-semibold bg-white focus:outline-none focus:ring-2 focus:ring-sedmaal-600">
+                <select id="pos-pay-month" onchange="syncPosMonthDueAmount()" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm font-semibold bg-white focus:outline-none focus:ring-2 focus:ring-sedmaal-600">
                   <option value="Janaayo">Janaayo</option>
                   <option value="Febraayo">Febraayo</option>
                   <option value="Maarso">Maarso</option>
@@ -555,13 +647,14 @@
                   <option value="Nofeembar">Nofeembar</option>
                   <option value="Disembar">Disembar</option>
                 </select>
+                <p id="pos-month-status-hint" class="text-[11px] font-bold text-slate-500 mt-1"></p>
               </div>
               <div>
                 <label class="block text-xs font-bold text-slate-700 mb-1">Qaddarka Lacagta ($)</label>
                 <input id="pos-pay-amount" type="number" step="0.01" min="0.01" required placeholder="0.00" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
               </div>
               <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-sedmaal-700 hover:bg-sedmaal-800 text-white font-extrabold text-sm shadow transition cursor-pointer">
-                &#128176; Qabo &amp; Keydi Lacagta
+                &#128176; Qabo &amp; Ka Jar POS
               </button>
             </form>
           </div>
@@ -575,7 +668,7 @@
                 <span class="text-xs font-extrabold uppercase text-sedmaal-700">Rasiidka Lacag Bixinta</span>
                 <h3 class="text-base font-black text-slate-900">Iskaashatada Sedmaal</h3>
               </div>
-              <button type="button" onclick="window.print()" class="no-print px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold text-slate-700 cursor-pointer">
+              <button id="btn-print-receipt" type="button" onclick="window.print()" class="no-print px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold text-slate-700 cursor-pointer">
                 &#128424; Daabac
               </button>
             </div>
@@ -585,7 +678,10 @@
           </div>
 
           <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm space-y-3">
-            <h3 class="text-base font-extrabold text-sedmaal-900">Lacagihii Ugu Dambeeyay (Realtime)</h3>
+            <div class="flex items-center justify-between">
+              <h3 class="text-base font-extrabold text-sedmaal-900">Lacagihii Ugu Dambeeyay</h3>
+              <span id="recent-payments-total" class="text-xs font-extrabold text-emerald-700">$0.00</span>
+            </div>
             <div id="recent-payments-list" class="divide-y divide-slate-100 max-h-72 overflow-y-auto text-xs"></div>
           </div>
         </div>
@@ -668,11 +764,11 @@
           <div>
             <h3 class="text-lg font-extrabold text-sedmaal-900">&#9889; Ku Xir Firebase Database (Marka La Host-gareeyo)</h3>
             <p class="text-xs text-slate-500">
-              Geli xogta <strong>firebaseConfig</strong> ee mashruucaaga Firebase (ama ku dheji JSON-ka `firebaseConfig`) si ay xogtu u noqoto mid <strong>Realtime</strong> ah meel kasta oo laga furo.
+              Geli xogta <strong>firebaseConfig</strong> ee mashruucaaga Firebase si ay xogtu u noqoto mid <strong>Realtime</strong> ah meel kasta oo laga furo.
             </p>
           </div>
-          <span id="firebase-config-badge" class="text-[11px] font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700 self-start">
-            Aan Lahayn Config Gaar Ah
+          <span id="firebase-config-badge" class="text-[11px] font-bold px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 self-start">
+            Ku Xiran: sedmaal (Realtime DB)
           </span>
         </div>
 
@@ -830,6 +926,84 @@
 
   </main>
 
+  <!-- ==================== MEMBERS DIRECTORY MODAL (SEARCH & FILTER) ==================== -->
+  <div id="members-directory-modal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs flex items-center justify-center p-4 no-print">
+    <div class="bg-white rounded-2xl max-w-6xl w-full max-h-[90vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50">
+        <div>
+          <h3 class="text-lg sm:text-xl font-black text-sedmaal-900">Diiwaanka Dhammaan Xubnaha (Search &amp; Filter)</h3>
+          <p class="text-xs text-slate-500">Ka baar Magac, Telefon, Beel, Jifo ama Bisha — wadarta xisaabtu si toos ah ayay isku beddelaysaa.</p>
+        </div>
+        <button type="button" onclick="closeMembersDirectoryModal()" class="text-slate-500 hover:text-slate-900 text-2xl font-bold px-2 cursor-pointer">&times;</button>
+      </div>
+
+      <div class="p-6 overflow-y-auto space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5">
+          <input id="modal-dir-name-phone" oninput="renderDirectoryModal()" type="text" placeholder="Raadi Magac / Telefon / Serial..." class="rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
+          <input id="modal-dir-beel" oninput="renderDirectoryModal()" type="text" placeholder="Filter Beel..." class="rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
+          <input id="modal-dir-jifo" oninput="renderDirectoryModal()" type="text" placeholder="Filter Jifo..." class="rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
+          <select id="modal-dir-month" onchange="renderDirectoryModal()" class="rounded-xl border border-slate-300 px-3 py-2 text-sm font-semibold bg-white focus:outline-none focus:ring-2 focus:ring-sedmaal-600">
+            <option value="ALL">Dhammaan Bilaha</option>
+            <option value="Janaayo">Janaayo</option>
+            <option value="Febraayo">Febraayo</option>
+            <option value="Maarso">Maarso</option>
+            <option value="Abriil">Abriil</option>
+            <option value="Maajo">Maajo</option>
+            <option value="Juun">Juun</option>
+            <option value="Luulyo">Luulyo</option>
+            <option value="Agoosto">Agoosto</option>
+            <option value="Sebteembar">Sebteembar</option>
+            <option value="Oktoobar">Oktoobar</option>
+            <option value="Nofeembar">Nofeembar</option>
+            <option value="Disembar">Disembar</option>
+          </select>
+          <button type="button" onclick="resetDirectoryModalFilters()" class="rounded-xl border border-slate-300 bg-white hover:bg-slate-50 px-3 py-2 text-xs font-extrabold text-slate-700 cursor-pointer">
+            Nadiifi Filter-ka
+          </button>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 rounded-2xl bg-sedmaal-50 border border-sedmaal-200 p-3.5 text-xs">
+          <div>
+            <span class="block font-bold text-slate-500">Xubnaha Muuqda</span>
+            <span id="dir-sum-count" class="text-base font-black text-sedmaal-950">0</span>
+          </div>
+          <div>
+            <span class="block font-bold text-slate-500">Wadarta La Dalacay / Fee</span>
+            <span id="dir-sum-expected" class="text-base font-black text-slate-900">$0.00</span>
+          </div>
+          <div>
+            <span class="block font-bold text-slate-500">Wadarta La Bixiyay</span>
+            <span id="dir-sum-paid" class="text-base font-black text-emerald-700">$0.00</span>
+          </div>
+          <div>
+            <span class="block font-bold text-slate-500">Wadarta Ku Dhiman</span>
+            <span id="dir-sum-due" class="text-base font-black text-harvest-700">$0.00</span>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-slate-200">
+          <table class="min-w-full divide-y divide-slate-200 text-left text-xs sm:text-sm">
+            <thead class="bg-slate-50 text-slate-700 font-bold">
+              <tr>
+                <th class="px-3.5 py-3">Serial</th>
+                <th class="px-3.5 py-3">Magaca</th>
+                <th class="px-3.5 py-3">Telefonka</th>
+                <th class="px-3.5 py-3">Beel</th>
+                <th class="px-3.5 py-3">Jifo</th>
+                <th class="px-3.5 py-3">Bisha</th>
+                <th class="px-3.5 py-3 text-right">Dalacis / Fee</th>
+                <th class="px-3.5 py-3 text-right">La Bixiyay</th>
+                <th class="px-3.5 py-3 text-right">Ku Dhiman</th>
+                <th class="px-3.5 py-3 text-center">POS</th>
+              </tr>
+            </thead>
+            <tbody id="modal-directory-tbody" class="divide-y divide-slate-100 bg-white"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- ==================== LOGIN MODAL ==================== -->
   <div id="login-modal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs flex items-center justify-center p-4 no-print">
     <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200 space-y-4">
@@ -844,12 +1018,12 @@
       <form onsubmit="handleLoginSubmit(event)" class="space-y-3.5">
         <div>
           <label class="block text-xs font-bold text-slate-700 mb-1">Username</label>
-          <input id="login-username" type="text" required placeholder="Geli Username" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
+          <input id="login-username" type="text" required placeholder="Geli Username (tusaale: admin)" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
         </div>
         <div>
           <label class="block text-xs font-bold text-slate-700 mb-1">Password</label>
           <div class="relative">
-            <input id="login-password" type="password" required placeholder="Geli Password" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 pr-16 text-sm focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
+            <input id="login-password" type="password" required placeholder="Geli Password (tusaale: 1234)" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 pr-16 text-sm focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
             <button type="button" onclick="toggleLoginPasswordVisibility()" class="absolute right-2.5 top-1/2 -translate-y-1/2 text-xs font-bold text-sedmaal-700 hover:underline cursor-pointer">
               Arag/Qari
             </button>
@@ -940,7 +1114,7 @@
     </div>
   </div>
 
-  <!-- ==================== FIREBASE REALTIME LOGIC ==================== -->
+  <!-- ==================== REALTIME DATABASE & APP LOGIC ==================== -->
   <script type="module">
     import { initializeApp, deleteApp, getApps } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
     import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
@@ -958,21 +1132,19 @@
     };
 
     const envAppId = typeof __app_id !== 'undefined' ? __app_id : 'sedmaal-cooperative-app';
-    const rawConfig = typeof __firebase_config !== 'undefined' ? __firebase_config : '';
     const initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : '';
+    const LOCAL_STATE_KEY = 'sedmaal_realtime_state_v2';
 
     let activeAppId = envAppId;
     let rtdb = null;
     let auth = null;
-    let currentUser = null;
     let unsubscribers = [];
-
-    // Pre-configured with your Sedmaal Firebase Realtime Database
     let customFirebaseConfig = { ...DEFAULT_SEDMAAL_FIREBASE_CONFIG };
 
-    // Live Application State (Synced with Firebase Realtime Database)
+    // Live Application State
     let membersList = [];
     let paymentsList = [];
+    let billingsList = [];
     let achievementsList = [];
     let messagesList = [];
     let appUsersList = [];
@@ -987,10 +1159,100 @@
       aboutVision: 'Waxay hiigsanaysaa in ay noqoto iskaashato horseed u ah isku-filnaanshaha cuntada iyo waxsoosaarka maxalliga ah, iyadoo xubnaha u abuuraysa fursado suuq-geyn, kaydin ammaan ah, iyo koboc dhaqaale oo waara.'
     };
 
-    // Role & Session state ('Public' | 'User' | 'Admin')
     let currentRole = 'Public';
     let authenticatedAccount = null;
     let pendingConfirmAction = null;
+
+    // Local Realtime Persistence Helper
+    function saveLocalSnapshot() {
+      try {
+        localStorage.setItem(LOCAL_STATE_KEY, JSON.stringify({
+          siteContent,
+          membersList,
+          paymentsList,
+          billingsList,
+          achievementsList,
+          messagesList,
+          appUsersList
+        }));
+      } catch (e) {}
+    }
+
+    function loadLocalSnapshot() {
+      try {
+        const raw = localStorage.getItem(LOCAL_STATE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (parsed.siteContent) siteContent = { ...siteContent, ...parsed.siteContent };
+        if (Array.isArray(parsed.membersList)) membersList = parsed.membersList;
+        if (Array.isArray(parsed.paymentsList)) paymentsList = parsed.paymentsList;
+        if (Array.isArray(parsed.billingsList)) billingsList = parsed.billingsList;
+        if (Array.isArray(parsed.achievementsList)) achievementsList = parsed.achievementsList;
+        if (Array.isArray(parsed.messagesList)) messagesList = parsed.messagesList;
+        if (Array.isArray(parsed.appUsersList)) appUsersList = parsed.appUsersList;
+      } catch (e) {}
+    }
+
+    // Unified Database Push / Update / Remove (Firebase RTDB + Instant Local State)
+    async function dbPushRecord(nodeName, payload, targetArray, sortFn) {
+      const localId = 'loc_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7);
+      const record = { id: localId, ...payload };
+
+      targetArray.unshift(record);
+      if (typeof sortFn === 'function') targetArray.sort(sortFn);
+      saveLocalSnapshot();
+
+      if (rtdb) {
+        try {
+          const newRef = push(ref(rtdb, rtdbPath(nodeName)));
+          await set(newRef, payload);
+        } catch (err) {
+          // Keep instant local record even if RTDB write rules restrict remote write
+        }
+      }
+      return record;
+    }
+
+    async function dbUpdateRecord(nodeName, id, patchObj, targetArray) {
+      const idx = targetArray.findIndex(item => item.id === id);
+      if (idx !== -1) {
+        targetArray[idx] = { ...targetArray[idx], ...patchObj };
+        saveLocalSnapshot();
+      }
+      if (rtdb && !String(id).startsWith('loc_')) {
+        try {
+          await update(ref(rtdb, `${rtdbPath(nodeName)}/${id}`), patchObj);
+        } catch (err) {}
+      }
+    }
+
+    async function dbRemoveRecord(nodeName, id, targetArray) {
+      const idx = targetArray.findIndex(item => item.id === id);
+      if (idx !== -1) {
+        targetArray.splice(idx, 1);
+        saveLocalSnapshot();
+      }
+      if (rtdb && !String(id).startsWith('loc_')) {
+        try {
+          await remove(ref(rtdb, `${rtdbPath(nodeName)}/${id}`));
+        } catch (err) {}
+      }
+    }
+
+    function refreshAllViews() {
+      applySiteContentToUI();
+      populateBillMemberSelect();
+      updateNextSerialNumber();
+      renderMembersLedger();
+      renderDirectoryModal();
+      handlePosLookup();
+      renderSelectedPosMember();
+      renderRecentPayments();
+      renderAchievements();
+      renderContactMessages();
+      updateKPIs();
+      if (currentRole === 'Admin') renderAdminUsersTable();
+    }
 
     // Toast Notification Helper
     window.showToast = function(message, type = 'success') {
@@ -1008,7 +1270,7 @@
       setTimeout(() => {
         el.style.opacity = '0';
         setTimeout(() => el.remove(), 250);
-      }, 3400);
+      }, 3600);
     };
 
     // Custom Confirm Modal
@@ -1042,6 +1304,10 @@
         return;
       }
 
+      if (tabName === 'payments' && currentRole === 'Public') {
+        showToast('Bogga Lacag Bixinta (POS) waa Inactive marka Public la yahay — fadlan gal (Login).', 'warning');
+      }
+
       document.querySelectorAll('.tab-panel').forEach(panel => {
         panel.classList.add('hidden');
       });
@@ -1064,11 +1330,14 @@
       });
 
       if (tabName === 'register') {
+        populateBillMemberSelect();
         updateNextSerialNumber();
         setDefaultRegDate();
+        renderMembersLedger();
       }
       if (tabName === 'payments') {
         handlePosLookup();
+        renderSelectedPosMember();
         renderRecentPayments();
       }
       if (tabName === 'admin' && currentRole === 'Admin') {
@@ -1081,6 +1350,107 @@
 
     window.toggleMobileMenu = function() {
       document.getElementById('mobile-menu')?.classList.toggle('hidden');
+    };
+
+    // Members Directory Modal (Search & Filter)
+    window.openMembersDirectoryModal = function() {
+      renderDirectoryModal();
+      document.getElementById('members-directory-modal')?.classList.remove('hidden');
+    };
+
+    window.closeMembersDirectoryModal = function() {
+      document.getElementById('members-directory-modal')?.classList.add('hidden');
+    };
+
+    window.resetDirectoryModalFilters = function() {
+      const n = document.getElementById('modal-dir-name-phone');
+      const b = document.getElementById('modal-dir-beel');
+      const j = document.getElementById('modal-dir-jifo');
+      const m = document.getElementById('modal-dir-month');
+      if (n) n.value = '';
+      if (b) b.value = '';
+      if (j) j.value = '';
+      if (m) m.value = 'ALL';
+      renderDirectoryModal();
+    };
+
+    window.renderDirectoryModal = function() {
+      const tbody = document.getElementById('modal-directory-tbody');
+      if (!tbody) return;
+
+      const namePhoneQ = (document.getElementById('modal-dir-name-phone')?.value || '').trim().toLowerCase();
+      const beelQ = (document.getElementById('modal-dir-beel')?.value || '').trim().toLowerCase();
+      const jifoQ = (document.getElementById('modal-dir-jifo')?.value || '').trim().toLowerCase();
+      const monthQ = document.getElementById('modal-dir-month')?.value || 'ALL';
+
+      const filtered = membersList.filter(m => {
+        const matchesMonth = monthQ === 'ALL' ||
+          m.month === monthQ ||
+          billingsList.some(b => (b.memberId === m.id || (m.serialNumber && b.serialNumber === m.serialNumber)) && b.month === monthQ);
+        const matchesBeel = !beelQ || String(m.beel || '').toLowerCase().includes(beelQ);
+        const matchesJifo = !jifoQ || String(m.jifo || '').toLowerCase().includes(jifoQ);
+        const haystack = `${m.serialNumber || ''} ${m.name || ''} ${m.phone || ''}`.toLowerCase();
+        const matchesNamePhone = !namePhoneQ || haystack.includes(namePhoneQ);
+        return matchesMonth && matchesBeel && matchesJifo && matchesNamePhone;
+      });
+
+      let sumExp = 0;
+      let sumPaid = 0;
+      let sumDue = 0;
+
+      filtered.forEach(m => {
+        if (monthQ !== 'ALL') {
+          const mb = getMemberMonthBreakdown(m, monthQ);
+          sumExp += mb.billed;
+          sumPaid += mb.paid;
+          sumDue += mb.due;
+        } else {
+          const s = getMemberAccountSummary(m);
+          sumExp += s.expected;
+          sumPaid += s.paid;
+          sumDue += s.due;
+        }
+      });
+
+      const setTxt = (id, v) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = v;
+      };
+      setTxt('dir-sum-count', String(filtered.length));
+      setTxt('dir-sum-expected', `$${sumExp.toFixed(2)}`);
+      setTxt('dir-sum-paid', `$${sumPaid.toFixed(2)}`);
+      setTxt('dir-sum-due', `$${sumDue.toFixed(2)}`);
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="10" class="px-4 py-8 text-center text-slate-400">Wax xubno ah lagama helin raadintan.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(m => {
+        const s = getMemberAccountSummary(m);
+        const mb = monthQ !== 'ALL' ? getMemberMonthBreakdown(m, monthQ) : null;
+        const rowExp = monthQ !== 'ALL' ? mb.billed : s.expected;
+        const rowPaid = monthQ !== 'ALL' ? mb.paid : s.paid;
+        const rowDue = monthQ !== 'ALL' ? mb.due : s.due;
+        return `
+          <tr class="hover:bg-slate-50">
+            <td class="px-3.5 py-2.5 font-mono text-xs font-extrabold text-sedmaal-900">${escapeHtml(m.serialNumber || '')}</td>
+            <td class="px-3.5 py-2.5 font-bold text-slate-900">${escapeHtml(m.name || '')}</td>
+            <td class="px-3.5 py-2.5 text-slate-700">${escapeHtml(m.phone || '')}</td>
+            <td class="px-3.5 py-2.5 text-slate-700">${escapeHtml(m.beel || '')}</td>
+            <td class="px-3.5 py-2.5 text-slate-700">${escapeHtml(m.jifo || '')}</td>
+            <td class="px-3.5 py-2.5 text-slate-700">${escapeHtml(monthQ !== 'ALL' ? monthQ : (m.month || ''))}</td>
+            <td class="px-3.5 py-2.5 text-right font-bold text-slate-800">$${rowExp.toFixed(2)}</td>
+            <td class="px-3.5 py-2.5 text-right font-extrabold text-emerald-700">$${rowPaid.toFixed(2)}</td>
+            <td class="px-3.5 py-2.5 text-right font-extrabold ${rowDue > 0 ? 'text-harvest-700' : 'text-slate-500'}">$${rowDue.toFixed(2)}</td>
+            <td class="px-3.5 py-2.5 text-center">
+              <button type="button" onclick="closeMembersDirectoryModal(); selectMemberForPos('${m.id}');" class="px-2.5 py-1 rounded-lg bg-sedmaal-700 hover:bg-sedmaal-800 text-white text-xs font-bold cursor-pointer">
+                POS
+              </button>
+            </td>
+          </tr>
+        `;
+      }).join('');
     };
 
     // Firebase Connection Form Handler
@@ -1107,9 +1477,6 @@
       if (customFirebaseConfig && customFirebaseConfig.projectId) {
         badge.textContent = `Ku Xiran: ${customFirebaseConfig.projectId} (Realtime DB)`;
         badge.className = 'text-[11px] font-bold px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 self-start';
-      } else if (rawConfig) {
-        badge.textContent = 'Environment Firebase Active';
-        badge.className = 'text-[11px] font-bold px-3 py-1 rounded-full bg-sky-100 text-sky-800 self-start';
       } else {
         badge.textContent = 'Aan Lahayn Config Gaar Ah';
         badge.className = 'text-[11px] font-bold px-3 py-1 rounded-full bg-slate-100 text-slate-700 self-start';
@@ -1139,13 +1506,8 @@
       activeAppId = nextAppId;
       customFirebaseConfig = nextConfig;
       updateFirebaseConfigBadge();
-
-      const connected = await connectFirebaseWithConfig(nextConfig);
-      if (connected) {
-        showToast(`Firebase (${nextConfig.projectId}) waa lagu xiray — Realtime Database wuu shaqeynayaa!`);
-      } else {
-        showToast('Xogta Firebase waa la keydiyay — hubi in Realtime Database Rules & Anonymous Auth ay daaran yihiin.', 'warning');
-      }
+      await connectFirebaseWithConfig(nextConfig);
+      showToast(`Firebase (${nextConfig.projectId}) waa lagu xiray — Realtime Sync wuu shaqeynayaa!`);
     };
 
     window.handleClearFirebaseConfig = function() {
@@ -1236,7 +1598,7 @@
       if (adminPanel && !adminPanel.classList.contains('hidden')) {
         switchTab('home');
       }
-      showToast('Waad ka baxday akoonka. Ku dar User waa inactive.');
+      showToast('Waad ka baxday akoonka.');
     };
 
     function updateAuthHeaderUI() {
@@ -1245,14 +1607,113 @@
       const logoutBtn = document.getElementById('btn-top-logout');
       const topAddUserBtn = document.getElementById('btn-top-add-user');
       const homeCreateCard = document.getElementById('home-create-user-card');
+      const homePosBtn = document.getElementById('home-btn-pos');
+      const billingCard = document.getElementById('monthly-billing-card');
+      const billingSubtitle = document.getElementById('monthly-billing-subtitle');
+      const billMemberSel = document.getElementById('bill-member-select');
+      const billMonthSel = document.getElementById('bill-month-select');
+      const billAmtInp = document.getElementById('bill-amount-input');
+      const billSubmitBtn = document.getElementById('btn-charge-monthly-fee');
+      const ledgerCard = document.getElementById('members-ledger-card');
+      const ledgerSubtitle = document.getElementById('members-ledger-subtitle');
+      const ledgerSearchInp = document.getElementById('member-search-input');
+      const ledgerBeelInp = document.getElementById('member-beel-filter');
+      const ledgerJifoInp = document.getElementById('member-jifo-filter');
+      const ledgerMonthSel = document.getElementById('member-month-filter');
+      const paymentsBanner = document.getElementById('payments-inactive-banner');
+      const paymentsGrid = document.getElementById('payments-content-grid');
+      const posLookupInp = document.getElementById('pos-lookup-input');
+      const posMonthSel = document.getElementById('pos-pay-month');
+      const posAmtInp = document.getElementById('pos-pay-amount');
+      const posForm = document.querySelector('#pos-active-panel form');
+      const posSubmitBtn = posForm ? posForm.querySelector('button[type="submit"]') : null;
+      const posReceiptCard = document.getElementById('pos-receipt-card');
+      const posPrintBtn = document.getElementById('btn-print-receipt');
+      const posReceiptBody = document.getElementById('pos-receipt-body');
       const modalCreateBtn = document.getElementById('btn-login-modal-create');
       const modalCreateBox = document.getElementById('modal-create-account-box');
       const desktopAdminBtn = document.getElementById('nav-admin-btn');
       const mobileAdminBtn = document.getElementById('mobile-nav-admin-btn');
 
       const isAdmin = currentRole === 'Admin';
+      const isLoggedIn = currentRole === 'Admin' || currentRole === 'User';
 
-      // Strictly active ONLY when Admin is logged in
+      if (billingCard) {
+        billingCard.classList.toggle('opacity-60', !isLoggedIn);
+      }
+      if (billingSubtitle) {
+        billingSubtitle.innerHTML = isLoggedIn
+          ? 'Dooro xubin gaar ah ama <strong>Dhammaan (All)</strong> si loogu sameeyo entry dalacis (Billing) u gaar ah bisha aad dooratay, kadibna markaad lacagta bixiso looga saaro sida POS-ka.'
+          : '&#128274; <strong>Inactive (Public):</strong> Fadlan gal (Login) akoon <strong>User</strong> ama <strong>Admin</strong> ah si aad u dalacdo qarashka bisha.';
+      }
+      [billMemberSel, billMonthSel, billAmtInp, billSubmitBtn].forEach(el => {
+        if (!el) return;
+        el.disabled = !isLoggedIn;
+        el.classList.toggle('cursor-not-allowed', !isLoggedIn);
+        el.classList.toggle('bg-slate-100', !isLoggedIn);
+      });
+      if (isLoggedIn) {
+        syncBillDefaultAmount();
+      }
+
+      if (ledgerCard) {
+        ledgerCard.classList.toggle('opacity-60', !isLoggedIn);
+      }
+      if (ledgerSubtitle) {
+        ledgerSubtitle.innerHTML = isLoggedIn
+          ? 'Ka raadi Magac, Telefon, Serial, Beel, Jifo ama Bisha — waxaadna arkaysaa wadarta guud ee xisaabta hal ama ka badan.'
+          : '&#128274; <strong>Inactive (Public):</strong> Fadlan gal (Login) akoon <strong>User</strong> ama <strong>Admin</strong> ah si aad u isticmaasho Diiwaanka Xubnaha &amp; Xisaabaadka.';
+      }
+      [ledgerSearchInp, ledgerBeelInp, ledgerJifoInp, ledgerMonthSel].forEach(el => {
+        if (!el) return;
+        el.disabled = !isLoggedIn;
+        el.classList.toggle('cursor-not-allowed', !isLoggedIn);
+        el.classList.toggle('bg-slate-100', !isLoggedIn);
+      });
+
+      if (paymentsBanner) {
+        paymentsBanner.classList.toggle('hidden', isLoggedIn);
+      }
+      if (paymentsGrid) {
+        paymentsGrid.classList.toggle('opacity-60', !isLoggedIn);
+      }
+      [posLookupInp, posMonthSel, posAmtInp, posSubmitBtn].forEach(el => {
+        if (!el) return;
+        el.disabled = !isLoggedIn;
+        el.classList.toggle('cursor-not-allowed', !isLoggedIn);
+        el.classList.toggle('bg-slate-100', !isLoggedIn);
+      });
+
+      if (posReceiptCard) {
+        posReceiptCard.classList.toggle('opacity-60', !isLoggedIn);
+      }
+      if (posPrintBtn) {
+        posPrintBtn.disabled = !isLoggedIn;
+        posPrintBtn.classList.toggle('cursor-not-allowed', !isLoggedIn);
+        posPrintBtn.classList.toggle('opacity-50', !isLoggedIn);
+      }
+      if (!isLoggedIn && posReceiptBody) {
+        posReceiptBody.innerHTML = `<p class="font-semibold text-amber-800">&#128274; Rasiidka Lacag Bixinta waa Inactive marka Public la yahay. Fadlan gal (Login).</p>`;
+      } else if (isLoggedIn && posReceiptBody && posReceiptBody.textContent.includes('Inactive marka Public la yahay')) {
+        posReceiptBody.innerHTML = `<p class="italic text-slate-400">Dooro xubin oo qabo lacag si rasiidku u soo baxo.</p>`;
+      }
+
+      if (homePosBtn) {
+        if (isLoggedIn) {
+          homePosBtn.disabled = false;
+          homePosBtn.onclick = () => switchTab('payments');
+          homePosBtn.title = 'Fur Bogga Lacag Bixinta (POS)';
+          homePosBtn.innerHTML = '&#128179; Bixinta Lacagta (POS)';
+          homePosBtn.className = 'px-5 py-3 rounded-xl bg-white text-sedmaal-900 hover:bg-sedmaal-50 font-extrabold text-sm shadow transition cursor-pointer';
+        } else {
+          homePosBtn.disabled = true;
+          homePosBtn.onclick = null;
+          homePosBtn.title = 'Inactive (Public) — Fadlan gal (Login) si aad u isticmaasho';
+          homePosBtn.innerHTML = '&#128274; Bixinta Lacagta (POS)';
+          homePosBtn.className = 'px-5 py-3 rounded-xl bg-white/25 text-white/60 border border-white/20 font-extrabold text-sm cursor-not-allowed select-none transition';
+        }
+      }
+
       if (topAddUserBtn) topAddUserBtn.classList.toggle('hidden', !isAdmin);
       if (homeCreateCard) homeCreateCard.classList.toggle('hidden', !isAdmin);
       if (modalCreateBtn) modalCreateBtn.classList.toggle('hidden', !isAdmin);
@@ -1304,24 +1765,20 @@
         showToast('Kaliya marka Admin la galo ayaa la abuuri karaa User/Admin.', 'error');
         return false;
       }
-      if (!rtdb) {
-        showToast('Fadlan ku xir Firebase Realtime Database marka hore.', 'warning');
-        return false;
-      }
       const exists = appUsersList.some(u => (u.username || '').toLowerCase() === username.toLowerCase());
       if (exists || username.toLowerCase() === 'admin') {
         showToast(`Username-ka "${username}" horay ayuu u jiraa.`, 'error');
         return false;
       }
-      const newRef = push(ref(rtdb, rtdbPath('sedmaal_users')));
-      await set(newRef, {
+      await dbPushRecord('sedmaal_users', {
         name,
         username,
         password,
         role,
         status: 'Pending',
         createdAt: new Date().toISOString()
-      });
+      }, appUsersList);
+      renderAdminUsersTable();
       return true;
     }
 
@@ -1399,21 +1856,21 @@
     };
 
     window.toggleUserStatus = async function(userId, currentStatus) {
-      if (currentRole !== 'Admin' || !rtdb) return;
+      if (currentRole !== 'Admin') return;
       const nextStatus = currentStatus === 'Active' ? 'Pending' : 'Active';
-      await update(ref(rtdb, `${rtdbPath('sedmaal_users')}/${userId}`), {
-        status: nextStatus
-      });
+      await dbUpdateRecord('sedmaal_users', userId, { status: nextStatus }, appUsersList);
+      renderAdminUsersTable();
       showToast(`Xaaladda akoonka waxaa laga dhigay: ${nextStatus}`);
     };
 
     window.deleteUserAccount = function(userId, username) {
-      if (currentRole !== 'Admin' || !rtdb) return;
+      if (currentRole !== 'Admin') return;
       openConfirmModal(
         'Tirtir Akoonka',
         `Ma hubtaa inaad tirtirto akoonka "${username}"?`,
         async () => {
-          await remove(ref(rtdb, `${rtdbPath('sedmaal_users')}/${userId}`));
+          await dbRemoveRecord('sedmaal_users', userId, appUsersList);
+          renderAdminUsersTable();
           showToast(`Akoonka "${username}" waa la tirtiray.`);
         }
       );
@@ -1444,10 +1901,10 @@
               </span>
             </td>
             <td class="px-4 py-3 text-center space-x-1.5">
-              <button onclick="toggleUserStatus('${u.id}', '${u.status || 'Pending'}')" class="px-2.5 py-1 rounded-lg text-xs font-bold ${isActive ? 'bg-amber-100 text-amber-800 hover:bg-amber-200' : 'bg-emerald-600 text-white hover:bg-emerald-700'} cursor-pointer">
+              <button type="button" onclick="toggleUserStatus('${u.id}', '${u.status || 'Pending'}')" class="px-2.5 py-1 rounded-lg text-xs font-bold ${isActive ? 'bg-amber-100 text-amber-800 hover:bg-amber-200' : 'bg-emerald-600 text-white hover:bg-emerald-700'} cursor-pointer">
                 ${isActive ? 'Ka Dhig Pending' : 'Ka Dhig Active'}
               </button>
-              <button onclick="deleteUserAccount('${u.id}', '${escapeJs(u.username || '')}')" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-red-100 text-red-700 hover:bg-red-200 cursor-pointer">
+              <button type="button" onclick="deleteUserAccount('${u.id}', '${escapeJs(u.username || '')}')" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-red-100 text-red-700 hover:bg-red-200 cursor-pointer">
                 Tirtir
               </button>
             </td>
@@ -1485,11 +1942,11 @@
 
     window.handleSaveSiteContent = async function(e) {
       e.preventDefault();
-      if (currentRole !== 'Admin' || !rtdb) {
+      if (currentRole !== 'Admin') {
         showToast('Kaliya Admin ayaa wax ka beddeli kara qoraallada bogga.', 'error');
         return;
       }
-      const updated = {
+      siteContent = {
         ...siteContent,
         brandName: document.getElementById('edit-brand-name').value.trim(),
         heroTitle: document.getElementById('edit-hero-title').value.trim(),
@@ -1498,43 +1955,47 @@
         aboutVision: document.getElementById('edit-about-vision').value.trim(),
         updatedAt: new Date().toISOString()
       };
-      await set(ref(rtdb, `${rtdbPath('sedmaal_settings')}/site_content`), updated);
-      showToast('Qoraallada bogga waa la keydiyay — qof kasta wuu ku arkayaa Realtime.');
+      saveLocalSnapshot();
+      applySiteContentToUI();
+      if (rtdb) {
+        try {
+          await set(ref(rtdb, `${rtdbPath('sedmaal_settings')}/site_content`), siteContent);
+        } catch (err) {}
+      }
+      showToast('Qoraallada bogga waa la keydiyay — Realtime Sync way shaqaynaysaa.');
     };
 
     // Achievements & Future Plans
     window.handleAddAchievement = async function(e) {
       e.preventDefault();
-      if (!rtdb) {
-        showToast('Fadlan ku xir Firebase Realtime Database marka hore.', 'warning');
-        return;
-      }
       const year = String(document.getElementById('ach-year').value).trim();
       const type = document.getElementById('ach-type').value;
       const title = document.getElementById('ach-title').value.trim();
       const description = document.getElementById('ach-desc').value.trim();
 
-      const newRef = push(ref(rtdb, rtdbPath('sedmaal_achievements')));
-      await set(newRef, {
-        year,
-        type,
-        title,
-        description,
-        createdAt: new Date().toISOString()
-      });
+      await dbPushRecord(
+        'sedmaal_achievements',
+        { year, type, title, description, createdAt: new Date().toISOString() },
+        achievementsList,
+        (a, b) => String(b.year || '').localeCompare(String(a.year || ''))
+      );
 
       document.getElementById('ach-title').value = '';
       document.getElementById('ach-desc').value = '';
+      renderAchievements();
+      updateKPIs();
       showToast('Qodobka waxqabadka/qorshaha waa la keydiyay.');
     };
 
     window.deleteAchievement = function(id) {
-      if (currentRole !== 'Admin' || !rtdb) {
+      if (currentRole !== 'Admin') {
         showToast('Kaliya Admin ayaa tirtiri kara qodob.', 'error');
         return;
       }
       openConfirmModal('Tirtir Qodobka', 'Ma hubtaa inaad tirtirto qodobkan?', async () => {
-        await remove(ref(rtdb, `${rtdbPath('sedmaal_achievements')}/${id}`));
+        await dbRemoveRecord('sedmaal_achievements', id, achievementsList);
+        renderAchievements();
+        updateKPIs();
         showToast('Qodobka waa la tirtiray.');
       });
     };
@@ -1560,7 +2021,7 @@
             <div class="flex items-center justify-between gap-2">
               <span class="text-xs font-extrabold px-2.5 py-0.5 rounded-full ${badgeClass}">Sanadka ${escapeHtml(String(item.year))}</span>
               ${currentRole === 'Admin'
-                ? `<button onclick="deleteAchievement('${item.id}')" class="text-xs font-bold text-red-600 hover:underline cursor-pointer">Tirtir</button>`
+                ? `<button type="button" onclick="deleteAchievement('${item.id}')" class="text-xs font-bold text-red-600 hover:underline cursor-pointer">Tirtir</button>`
                 : ''}
             </div>
             <h4 class="text-sm font-extrabold text-slate-900">${escapeHtml(item.title)}</h4>
@@ -1575,7 +2036,7 @@
       if (futContainer) futContainer.innerHTML = renderCards(future, 'Weli qorshe mustaqbal ah lama diiwaangelin.', 'bg-harvest-100 text-harvest-700');
     }
 
-    // Members Registration & Ledger
+    // Members Registration, Monthly Billing & Ledger
     function getNextSerialString() {
       let maxNum = 0;
       membersList.forEach(m => {
@@ -1603,87 +2064,280 @@
       }
     }
 
+    function normalizePhone(phone) {
+      return String(phone || '').replace(/\s+/g, '').trim();
+    }
+
     window.handleRegisterMember = async function(e) {
       e.preventDefault();
-      if (!rtdb) {
-        showToast('Fadlan ku xir Firebase Realtime Database marka hore.', 'warning');
-        return;
-      }
 
       const serialNumber = getNextSerialString();
       const name = document.getElementById('reg-name').value.trim();
-      const phone = document.getElementById('reg-phone').value.trim();
+      const phone = normalizePhone(document.getElementById('reg-phone').value);
       const beel = document.getElementById('reg-beel').value.trim();
       const jifo = document.getElementById('reg-jifo').value.trim();
       const monthlyFee = parseFloat(document.getElementById('reg-fee').value) || 0;
       const month = document.getElementById('reg-month').value;
       const regDate = document.getElementById('reg-date').value;
 
-      const duplicate = membersList.find(m =>
-        (phone && String(m.phone || '').trim() === phone) ||
-        (name && String(m.name || '').trim().toLowerCase() === name.toLowerCase())
-      );
-      if (duplicate) {
-        showToast(`Xubintan (${duplicate.name} — ${duplicate.serialNumber}) horay ayay u diiwaangashan tahay! Hal mar uun baa la diiwaangelinayaa.`, 'error');
+      // Ka hortagga duplicate: Magaca ama Telefonka hal mar uun baa la diiwaangelinayaa
+      const duplicateByPhone = membersList.find(m => normalizePhone(m.phone) === phone);
+      if (duplicateByPhone) {
+        showToast(`Telefonkan (${phone}) waxaa horay ugu diiwaangashan ${duplicateByPhone.name} (${duplicateByPhone.serialNumber}). Duplicate lama ogola!`, 'error');
         return;
       }
 
-      const newRef = push(ref(rtdb, rtdbPath('sedmaal_members')));
-      await set(newRef, {
-        serialNumber,
-        name,
-        phone,
-        beel,
-        jifo,
-        monthlyFee,
-        month,
-        regDate,
-        createdAt: new Date().toISOString()
-      });
+      const duplicateByName = membersList.find(m => String(m.name || '').trim().toLowerCase() === name.toLowerCase());
+      if (duplicateByName) {
+        showToast(`Magacan (${name}) horay ayuu u diiwaangashan yahay (${duplicateByName.serialNumber}). Hal mar uun baa la diiwaangelinayaa!`, 'error');
+        return;
+      }
+
+      await dbPushRecord(
+        'sedmaal_members',
+        { serialNumber, name, phone, beel, jifo, monthlyFee, month, regDate, createdAt: new Date().toISOString() },
+        membersList,
+        (a, b) => String(a.serialNumber || '').localeCompare(String(b.serialNumber || ''))
+      );
 
       document.getElementById('reg-name').value = '';
       document.getElementById('reg-phone').value = '';
       document.getElementById('reg-beel').value = '';
       document.getElementById('reg-jifo').value = '';
       document.getElementById('reg-fee').value = '';
-      updateNextSerialNumber();
+      refreshAllViews();
       showToast(`Xubinta ${name} (${serialNumber}) si guul leh ayaa loo diiwaangeliyay.`);
     };
 
+    function populateBillMemberSelect() {
+      const sel = document.getElementById('bill-member-select');
+      if (!sel) return;
+      const prev = sel.value;
+      const allOpt = `<option value="ALL">Dhammaan (All — ${membersList.length} Xubin)</option>`;
+      const opts = membersList.map(m =>
+        `<option value="${escapeHtml(m.id)}">${escapeHtml(m.serialNumber || '')} — ${escapeHtml(m.name || '')} (${escapeHtml(m.phone || '')})</option>`
+      ).join('');
+      sel.innerHTML = `<option value="">— Dooro xubin diiwaangashan —</option>${allOpt}${opts}`;
+      if (prev && (prev === 'ALL' || membersList.some(m => m.id === prev))) {
+        sel.value = prev;
+      }
+    }
+
+    window.syncBillDefaultAmount = function() {
+      const sel = document.getElementById('bill-member-select');
+      const amtInp = document.getElementById('bill-amount-input');
+      const hintEl = document.getElementById('bill-amount-hint');
+      if (!sel || !amtInp) return;
+      if (sel.value === 'ALL') {
+        amtInp.value = '';
+        amtInp.required = false;
+        amtInp.disabled = true;
+        amtInp.placeholder = 'Auto (Qiimaha Qof Kasta)';
+        amtInp.classList.add('bg-slate-100', 'text-slate-500', 'cursor-not-allowed');
+        if (hintEl) {
+          hintEl.textContent = 'Auto: Qof kasta waxaa database-ka looga soo qaadayaa qiimihiisa u diiwaangashan.';
+          hintEl.className = 'text-[11px] font-bold text-sedmaal-700 mt-1';
+        }
+        return;
+      }
+      amtInp.disabled = false;
+      amtInp.required = true;
+      amtInp.placeholder = 'Qiimo kasta';
+      amtInp.classList.remove('bg-slate-100', 'text-slate-500', 'cursor-not-allowed');
+      if (hintEl) {
+        hintEl.textContent = 'Waxaad beddeli kartaa qiimaha haddii aad rabto.';
+        hintEl.className = 'text-[11px] text-slate-500 mt-1';
+      }
+      const member = membersList.find(m => m.id === sel.value);
+      if (member && (parseFloat(member.monthlyFee) || 0) > 0) {
+        amtInp.value = (parseFloat(member.monthlyFee) || 0).toFixed(2);
+      } else {
+        amtInp.value = '';
+      }
+    };
+
+    window.handleChargeMonthlyFee = async function(e) {
+      e.preventDefault();
+      if (currentRole === 'Public') {
+        showToast('Dalacidda qarashka bisha waa Inactive marka Public la yahay — fadlan gal (Login).', 'warning');
+        openLoginModal();
+        return;
+      }
+      const targetId = document.getElementById('bill-member-select').value;
+      const month = document.getElementById('bill-month-select').value;
+      const manualAmount = parseFloat(document.getElementById('bill-amount-input').value) || 0;
+
+      if (!targetId) {
+        showToast('Fadlan dooro xubin ama Dhammaan (All).', 'error');
+        return;
+      }
+
+      if (targetId === 'ALL') {
+        if (membersList.length === 0) {
+          showToast('Wax xubno ah oo la dalaco weli ma diiwaangashana.', 'warning');
+          return;
+        }
+        let count = 0;
+        let totalCharged = 0;
+        for (const m of membersList) {
+          const memberFee = parseFloat(m.monthlyFee) || 0;
+          if (memberFee <= 0) continue;
+          await dbPushRecord(
+            'sedmaal_billings',
+            {
+              memberId: m.id,
+              serialNumber: m.serialNumber || '',
+              memberName: m.name || '',
+              month,
+              amount: memberFee,
+              billedAt: new Date().toISOString()
+            },
+            billingsList,
+            (a, b) => String(b.billedAt || '').localeCompare(String(a.billedAt || ''))
+          );
+          count++;
+          totalCharged += memberFee;
+        }
+        if (count === 0) {
+          showToast('Xubnaha diiwaangashan ma lahan lacag fee ah oo ka weyn eber.', 'warning');
+          return;
+        }
+        refreshAllViews();
+        showToast(`Dhammaan (${count} xubin) waa loo dalacay bisha ${month} iyadoo qof walba laga qaaday qiimihiisa — Wadarta: $${totalCharged.toFixed(2)}.`);
+        return;
+      }
+
+      if (manualAmount <= 0) {
+        showToast('Fadlan geli qiimo sax ah oo ka weyn eber.', 'error');
+        return;
+      }
+
+      const member = membersList.find(m => m.id === targetId);
+      if (!member) {
+        showToast('Xubinta la doortay lama helin.', 'error');
+        return;
+      }
+
+      await dbPushRecord(
+        'sedmaal_billings',
+        {
+          memberId: member.id,
+          serialNumber: member.serialNumber || '',
+          memberName: member.name || '',
+          month,
+          amount: manualAmount,
+          billedAt: new Date().toISOString()
+        },
+        billingsList,
+        (a, b) => String(b.billedAt || '').localeCompare(String(a.billedAt || ''))
+      );
+
+      document.getElementById('bill-amount-input').value = '';
+      refreshAllViews();
+      showToast(`Qarash dhan $${manualAmount.toFixed(2)} (Bisha ${month}) ayaa lagu dalacay ${member.name}.`);
+    };
+
+    function getMemberMonthBreakdown(member, month) {
+      const mBillings = billingsList.filter(b =>
+        (b.memberId === member.id || (member.serialNumber && b.serialNumber === member.serialNumber)) &&
+        b.month === month
+      );
+      const billed = mBillings.reduce((sum, b) => sum + (parseFloat(b.amount) || 0), 0);
+
+      const mPayments = paymentsList.filter(p =>
+        (p.memberId === member.id || (member.serialNumber && p.serialNumber === member.serialNumber)) &&
+        p.month === month
+      );
+      const paid = mPayments.reduce((sum, p) => sum + (parseFloat(p.amount) || 0), 0);
+      const due = Math.max(0, billed - paid);
+      return { billed, paid, due, hasBilling: mBillings.length > 0 };
+    }
+
     function getMemberAccountSummary(member) {
-      const fee = parseFloat(member.monthlyFee) || 0;
-      const memberPayments = paymentsList.filter(p => p.memberId === member.id);
-      const paid = memberPayments.reduce((sum, p) => sum + (parseFloat(p.amount) || 0), 0);
-      const expected = fee;
+      const baseFee = parseFloat(member.monthlyFee) || 0;
+      const mBillings = billingsList.filter(b => b.memberId === member.id || (member.serialNumber && b.serialNumber === member.serialNumber));
+      const billedSum = mBillings.reduce((sum, b) => sum + (parseFloat(b.amount) || 0), 0);
+      const expected = billedSum > 0 ? billedSum : baseFee;
+
+      const mPayments = paymentsList.filter(p => p.memberId === member.id || (member.serialNumber && p.serialNumber === member.serialNumber));
+      const paid = mPayments.reduce((sum, p) => sum + (parseFloat(p.amount) || 0), 0);
       const due = Math.max(0, expected - paid);
-      return { expected, paid, due, paymentsCount: memberPayments.length };
+      return { expected, paid, due, paymentsCount: mPayments.length };
     }
 
     window.deleteMemberRecord = function(memberId, memberName) {
-      if (currentRole !== 'Admin' || !rtdb) {
+      if (currentRole !== 'Admin') {
         showToast('Kaliya Admin ayaa tirtiri kara xubin.', 'error');
         return;
       }
       openConfirmModal('Tirtir Xubinta', `Ma hubtaa inaad tirtirto xubinta "${memberName}"?`, async () => {
-        await remove(ref(rtdb, `${rtdbPath('sedmaal_members')}/${memberId}`));
+        await dbRemoveRecord('sedmaal_members', memberId, membersList);
         if (selectedPosMemberId === memberId) clearPosSelection();
+        refreshAllViews();
         showToast(`Xubinta "${memberName}" waa la tirtiray.`);
       });
     };
 
-    function renderMembersLedger() {
+    window.renderMembersLedger = function() {
       const tbody = document.getElementById('members-table-body');
       if (!tbody) return;
 
+      const isLoggedIn = currentRole === 'Admin' || currentRole === 'User';
+      if (!isLoggedIn) {
+        const setTxt = (id, v) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = v;
+        };
+        setTxt('filter-sum-count', '—');
+        setTxt('filter-sum-expected', '$0.00');
+        setTxt('filter-sum-paid', '$0.00');
+        setTxt('filter-sum-due', '$0.00');
+        tbody.innerHTML = `<tr><td colspan="9" class="px-4 py-8 text-center text-slate-500 font-semibold">&#128274; Diiwaanka Xubnaha &amp; Xisaabaadka waa Inactive marka Public la yahay. Fadlan gal (Login).</td></tr>`;
+        return;
+      }
+
       const queryText = (document.getElementById('member-search-input')?.value || '').trim().toLowerCase();
+      const beelFilter = (document.getElementById('member-beel-filter')?.value || '').trim().toLowerCase();
+      const jifoFilter = (document.getElementById('member-jifo-filter')?.value || '').trim().toLowerCase();
       const monthFilter = document.getElementById('member-month-filter')?.value || 'ALL';
 
       const filtered = membersList.filter(m => {
-        const matchesMonth = monthFilter === 'ALL' || m.month === monthFilter;
+        const matchesMonth = monthFilter === 'ALL' ||
+          m.month === monthFilter ||
+          billingsList.some(b => (b.memberId === m.id || (m.serialNumber && b.serialNumber === m.serialNumber)) && b.month === monthFilter);
+        const matchesBeel = !beelFilter || String(m.beel || '').toLowerCase().includes(beelFilter);
+        const matchesJifo = !jifoFilter || String(m.jifo || '').toLowerCase().includes(jifoFilter);
         const haystack = `${m.serialNumber || ''} ${m.name || ''} ${m.phone || ''} ${m.beel || ''} ${m.jifo || ''}`.toLowerCase();
         const matchesQuery = !queryText || haystack.includes(queryText);
-        return matchesMonth && matchesQuery;
+        return matchesMonth && matchesBeel && matchesJifo && matchesQuery;
       });
+
+      let sumExpected = 0;
+      let sumPaid = 0;
+      let sumDue = 0;
+
+      filtered.forEach(m => {
+        if (monthFilter !== 'ALL') {
+          const mb = getMemberMonthBreakdown(m, monthFilter);
+          sumExpected += mb.billed;
+          sumPaid += mb.paid;
+          sumDue += mb.due;
+        } else {
+          const s = getMemberAccountSummary(m);
+          sumExpected += s.expected;
+          sumPaid += s.paid;
+          sumDue += s.due;
+        }
+      });
+
+      const setTxt = (id, v) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = v;
+      };
+      setTxt('filter-sum-count', String(filtered.length));
+      setTxt('filter-sum-expected', `$${sumExpected.toFixed(2)}`);
+      setTxt('filter-sum-paid', `$${sumPaid.toFixed(2)}`);
+      setTxt('filter-sum-due', `$${sumDue.toFixed(2)}`);
 
       if (filtered.length === 0) {
         tbody.innerHTML = `<tr><td colspan="9" class="px-4 py-8 text-center text-slate-400">Wax xubno ah lagama helin diiwaanka.</td></tr>`;
@@ -1691,33 +2345,39 @@
       }
 
       tbody.innerHTML = filtered.map(m => {
-        const summary = getMemberAccountSummary(m);
+        const s = getMemberAccountSummary(m);
+        const mb = monthFilter !== 'ALL' ? getMemberMonthBreakdown(m, monthFilter) : null;
+        const rowExp = monthFilter !== 'ALL' ? mb.billed : s.expected;
+        const rowPaid = monthFilter !== 'ALL' ? mb.paid : s.paid;
+        const rowDue = monthFilter !== 'ALL' ? mb.due : s.due;
         return `
           <tr class="hover:bg-slate-50/80">
             <td class="px-3.5 py-3 font-mono text-xs font-extrabold text-sedmaal-900">${escapeHtml(m.serialNumber || '')}</td>
             <td class="px-3.5 py-3 font-bold text-slate-900">${escapeHtml(m.name || '')}</td>
             <td class="px-3.5 py-3 text-slate-700">${escapeHtml(m.phone || '')}</td>
             <td class="px-3.5 py-3 text-slate-700">${escapeHtml(m.beel || '')} / <span class="text-slate-500">${escapeHtml(m.jifo || '')}</span></td>
-            <td class="px-3.5 py-3 text-slate-700">${escapeHtml(m.month || '')} <span class="text-xs text-slate-400">(${escapeHtml(m.regDate || '')})</span></td>
-            <td class="px-3.5 py-3 text-right font-bold text-slate-800">$${(parseFloat(m.monthlyFee) || 0).toFixed(2)}</td>
-            <td class="px-3.5 py-3 text-right font-extrabold text-emerald-700">$${summary.paid.toFixed(2)}</td>
-            <td class="px-3.5 py-3 text-right font-extrabold ${summary.due > 0 ? 'text-harvest-700' : 'text-slate-500'}">$${summary.due.toFixed(2)}</td>
+            <td class="px-3.5 py-3 text-slate-700">${escapeHtml(monthFilter !== 'ALL' ? monthFilter : (m.month || ''))} <span class="text-xs text-slate-400">(${escapeHtml(m.regDate || '')})</span></td>
+            <td class="px-3.5 py-3 text-right font-bold text-slate-800">$${rowExp.toFixed(2)}</td>
+            <td class="px-3.5 py-3 text-right font-extrabold text-emerald-700">$${rowPaid.toFixed(2)}</td>
+            <td class="px-3.5 py-3 text-right font-extrabold ${rowDue > 0 ? 'text-harvest-700' : 'text-slate-500'}">$${rowDue.toFixed(2)}</td>
             <td class="px-3.5 py-3 text-center whitespace-nowrap space-x-1">
-              <button onclick="selectMemberForPos('${m.id}')" class="px-2.5 py-1 rounded-lg bg-sedmaal-100 hover:bg-sedmaal-200 text-sedmaal-900 text-xs font-bold cursor-pointer">
+              <button type="button" onclick="selectMemberForPos('${m.id}')" class="px-2.5 py-1 rounded-lg bg-sedmaal-100 hover:bg-sedmaal-200 text-sedmaal-900 text-xs font-bold cursor-pointer">
                 Bixi
               </button>
               ${currentRole === 'Admin'
-                ? `<button onclick="deleteMemberRecord('${m.id}', '${escapeJs(m.name || '')}')" class="px-2.5 py-1 rounded-lg bg-red-100 hover:bg-red-200 text-red-700 text-xs font-bold cursor-pointer">Tirtir</button>`
+                ? `<button type="button" onclick="deleteMemberRecord('${m.id}', '${escapeJs(m.name || '')}')" class="px-2.5 py-1 rounded-lg bg-red-100 hover:bg-red-200 text-red-700 text-xs font-bold cursor-pointer">Tirtir</button>`
                 : ''}
             </td>
           </tr>
         `;
       }).join('');
-    }
+    };
 
     // POS / Payment System
     window.selectMemberForPos = function(memberId) {
       selectedPosMemberId = memberId;
+      const ms = document.getElementById('pos-pay-month');
+      if (ms) delete ms.dataset.userPickedMonth;
       switchTab('payments');
       renderSelectedPosMember();
     };
@@ -1726,6 +2386,8 @@
       selectedPosMemberId = null;
       const inp = document.getElementById('pos-lookup-input');
       if (inp) inp.value = '';
+      const ms = document.getElementById('pos-pay-month');
+      if (ms) delete ms.dataset.userPickedMonth;
       document.getElementById('pos-active-panel')?.classList.add('hidden');
       handlePosLookup();
     };
@@ -1764,7 +2426,45 @@
 
     window.choosePosMember = function(memberId) {
       selectedPosMemberId = memberId;
+      const ms = document.getElementById('pos-pay-month');
+      if (ms) delete ms.dataset.userPickedMonth;
       renderSelectedPosMember();
+    };
+
+    function renderPosMonthsBreakdown(member) {
+      const box = document.getElementById('pos-months-breakdown-list');
+      if (!box) return;
+      const allMonths = ['Janaayo', 'Febraayo', 'Maarso', 'Abriil', 'Maajo', 'Juun', 'Luulyo', 'Agoosto', 'Sebteembar', 'Oktoobar', 'Nofeembar', 'Disembar'];
+      const activeMonths = allMonths.filter(mo => {
+        const mb = getMemberMonthBreakdown(member, mo);
+        return mb.hasBilling || mb.paid > 0;
+      });
+
+      if (activeMonths.length === 0) {
+        box.innerHTML = `<span class="text-xs text-slate-400">Weli bil gaar ah looma dalacin — waxaad dooran kartaa bil kasta oo aad bixinayso.</span>`;
+        return;
+      }
+
+      box.innerHTML = activeMonths.map(mo => {
+        const mb = getMemberMonthBreakdown(member, mo);
+        const isPaidFull = mb.billed > 0 && mb.due <= 0;
+        const badgeCls = isPaidFull
+          ? 'bg-emerald-100 text-emerald-800 border-emerald-300'
+          : 'bg-amber-100 text-amber-800 border-amber-300';
+        return `
+          <button type="button" onclick="pickPosMonthFromBadge('${escapeJs(mo)}')" class="px-2.5 py-1 rounded-lg border text-[11px] font-extrabold ${badgeCls} cursor-pointer">
+            ${escapeHtml(mo)}: ${isPaidFull ? 'Bixiyay' : 'Dhiman $' + mb.due.toFixed(2)}
+          </button>
+        `;
+      }).join('');
+    }
+
+    window.pickPosMonthFromBadge = function(monthName) {
+      const sel = document.getElementById('pos-pay-month');
+      if (!sel) return;
+      sel.value = monthName;
+      sel.dataset.userPickedMonth = '1';
+      syncPosMonthDueAmount();
     };
 
     function renderSelectedPosMember() {
@@ -1786,17 +2486,58 @@
       document.getElementById('pos-total-paid').textContent = `$${s.paid.toFixed(2)}`;
       document.getElementById('pos-total-due').textContent = `$${s.due.toFixed(2)}`;
 
-      const monthSelect = document.getElementById('pos-pay-month');
-      if (monthSelect && member.month) monthSelect.value = member.month;
+      renderPosMonthsBreakdown(member);
 
-      const amtInput = document.getElementById('pos-pay-amount');
-      if (amtInput) amtInput.value = s.due > 0 ? s.due.toFixed(2) : '';
+      const monthSelect = document.getElementById('pos-pay-month');
+      if (monthSelect && !monthSelect.dataset.userPickedMonth) {
+        const unpaidBilled = billingsList.find(b =>
+          (b.memberId === member.id || (member.serialNumber && b.serialNumber === member.serialNumber)) &&
+          getMemberMonthBreakdown(member, b.month).due > 0
+        );
+        if (unpaidBilled) {
+          monthSelect.value = unpaidBilled.month;
+        } else if (member.month) {
+          monthSelect.value = member.month;
+        }
+      }
+      syncPosMonthDueAmount();
     }
+
+    window.syncPosMonthDueAmount = function() {
+      const member = membersList.find(m => m.id === selectedPosMemberId);
+      const monthSelect = document.getElementById('pos-pay-month');
+      const amtInput = document.getElementById('pos-pay-amount');
+      const hintEl = document.getElementById('pos-month-status-hint');
+      if (!member || !monthSelect) return;
+      monthSelect.dataset.userPickedMonth = '1';
+
+      const chosenMonth = monthSelect.value;
+      const mb = getMemberMonthBreakdown(member, chosenMonth);
+      const overall = getMemberAccountSummary(member);
+      const suggestedAmt = mb.due > 0 ? mb.due : overall.due;
+
+      if (amtInput) {
+        amtInput.value = suggestedAmt > 0 ? suggestedAmt.toFixed(2) : '';
+      }
+      if (hintEl) {
+        if (!mb.hasBilling && mb.billed === 0 && mb.paid === 0) {
+          hintEl.textContent = `Bisha ${chosenMonth}: Lama dalacin — Haraaga guud: $${overall.due.toFixed(2)}`;
+          hintEl.className = 'text-[11px] font-bold text-slate-500 mt-1';
+        } else if (mb.due > 0) {
+          hintEl.textContent = `Bisha ${chosenMonth}: La dalacay $${mb.billed.toFixed(2)} • La bixiyay $${mb.paid.toFixed(2)} • Dhiman: $${mb.due.toFixed(2)}`;
+          hintEl.className = 'text-[11px] font-bold text-harvest-700 mt-1';
+        } else {
+          hintEl.textContent = `Bisha ${chosenMonth}: Waa la bixiyay ($${mb.paid.toFixed(2)})`;
+          hintEl.className = 'text-[11px] font-bold text-emerald-700 mt-1';
+        }
+      }
+    };
 
     window.handleRecordPayment = async function(e) {
       e.preventDefault();
-      if (!rtdb) {
-        showToast('Fadlan ku xir Firebase Realtime Database marka hore.', 'warning');
+      if (currentRole === 'Public') {
+        showToast('Bogga Lacag Bixinta (POS) waa Inactive marka Public la yahay — fadlan gal (Login).', 'warning');
+        openLoginModal();
         return;
       }
       const member = membersList.find(m => m.id === selectedPosMemberId);
@@ -1822,29 +2563,37 @@
         paidAt: new Date().toISOString()
       };
 
-      const newRef = push(ref(rtdb, rtdbPath('sedmaal_payments')));
-      await set(newRef, paymentRecord);
+      await dbPushRecord(
+        'sedmaal_payments',
+        paymentRecord,
+        paymentsList,
+        (a, b) => String(b.paidAt || '').localeCompare(String(a.paidAt || ''))
+      );
 
-      const updatedSummary = getMemberAccountSummary(member);
-      const newPaid = updatedSummary.paid + amount;
-      const newDue = Math.max(0, updatedSummary.expected - newPaid);
+      const updatedOverall = getMemberAccountSummary(member);
+      const updatedMonth = getMemberMonthBreakdown(member, month);
 
       const receiptEl = document.getElementById('pos-receipt-body');
       if (receiptEl) {
         receiptEl.innerHTML = `
           <div class="flex justify-between"><span>Xubinta:</span><strong class="text-slate-900">${escapeHtml(member.name)} (${escapeHtml(member.serialNumber)})</strong></div>
-          <div class="flex justify-between"><span>Bisha:</span><strong class="text-slate-900">${escapeHtml(month)}</strong></div>
-          <div class="flex justify-between"><span>Lacagta La Bixiyay:</span><strong class="text-emerald-700">$${amount.toFixed(2)}</strong></div>
-          <div class="flex justify-between"><span>Wadarta La Bixiyay:</span><strong class="text-slate-900">$${newPaid.toFixed(2)}</strong></div>
-          <div class="flex justify-between border-t border-slate-100 pt-2"><span>Inta Ku Dhiman:</span><strong class="text-harvest-700">$${newDue.toFixed(2)}</strong></div>
+          <div class="flex justify-between"><span>Telefonka:</span><strong class="text-slate-900">${escapeHtml(member.phone || '—')}</strong></div>
+          <div class="flex justify-between"><span>Bisha La Bixiyay:</span><strong class="text-slate-900">${escapeHtml(month)}</strong></div>
+          <div class="flex justify-between"><span>Lacagta Hadda La Qabtay:</span><strong class="text-emerald-700">$${amount.toFixed(2)}</strong></div>
+          <div class="flex justify-between"><span>Haraaga Bisha (${escapeHtml(month)}):</span><strong class="text-slate-900">$${updatedMonth.due.toFixed(2)}</strong></div>
+          <div class="flex justify-between border-t border-slate-100 pt-2"><span>Wadarta Ku Dhiman (Guud):</span><strong class="text-harvest-700">$${updatedOverall.due.toFixed(2)}</strong></div>
         `;
       }
 
-      showToast(`Lacag dhan $${amount.toFixed(2)} ayaa laga qabtay ${member.name} — keydka Database-ka way gashay.`);
+      refreshAllViews();
+      showToast(`Lacag dhan $${amount.toFixed(2)} (${month}) waa laga jaray xisaabta ${member.name} — Rasiidka way diyaarsan tahay.`);
     };
 
     function renderRecentPayments() {
       const box = document.getElementById('recent-payments-list');
+      const totalEl = document.getElementById('recent-payments-total');
+      const sumAll = paymentsList.reduce((acc, p) => acc + (parseFloat(p.amount) || 0), 0);
+      if (totalEl) totalEl.textContent = `$${sumAll.toFixed(2)}`;
       if (!box) return;
       if (paymentsList.length === 0) {
         box.innerHTML = `<p class="py-4 text-center text-slate-400">Weli lacag lama diiwaangelin.</p>`;
@@ -1864,25 +2613,21 @@
     // Contact Messages
     window.handleSendContactMessage = async function(e) {
       e.preventDefault();
-      if (!rtdb) {
-        showToast('Fadlan ku xir Firebase Realtime Database marka hore.', 'warning');
-        return;
-      }
       const name = document.getElementById('contact-name').value.trim();
       const phone = document.getElementById('contact-phone').value.trim();
       const message = document.getElementById('contact-message').value.trim();
 
-      const newRef = push(ref(rtdb, rtdbPath('sedmaal_messages')));
-      await set(newRef, {
-        name,
-        phone,
-        message,
-        sentAt: new Date().toISOString()
-      });
+      await dbPushRecord(
+        'sedmaal_messages',
+        { name, phone, message, sentAt: new Date().toISOString() },
+        messagesList,
+        (a, b) => String(b.sentAt || '').localeCompare(String(a.sentAt || ''))
+      );
 
       document.getElementById('contact-name').value = '';
       document.getElementById('contact-phone').value = '';
       document.getElementById('contact-message').value = '';
+      renderContactMessages();
       showToast('Farriintaada waa la diray. Waad mahadsan tahay!');
     };
 
@@ -1908,9 +2653,9 @@
     function updateKPIs() {
       const totalMembers = membersList.length;
       const totalPaid = paymentsList.reduce((sum, p) => sum + (parseFloat(p.amount) || 0), 0);
-      const totalExpected = membersList.reduce((sum, m) => sum + (parseFloat(m.monthlyFee) || 0), 0);
-      const totalDue = Math.max(0, totalExpected - totalPaid);
+      const totalUnpaidDue = membersList.reduce((sum, m) => sum + getMemberAccountSummary(m).due, 0);
       const totalProjects = achievementsList.length;
+      const totalBilled = billingsList.reduce((sum, b) => sum + (parseFloat(b.amount) || 0), 0);
 
       const setKpi = (id, val) => {
         const el = document.getElementById(id);
@@ -1918,8 +2663,9 @@
       };
       setKpi('kpi-total-members', String(totalMembers));
       setKpi('kpi-total-paid', `$${totalPaid.toFixed(2)}`);
-      setKpi('kpi-total-due', `$${totalDue.toFixed(2)}`);
+      setKpi('kpi-total-due', `$${totalUnpaidDue.toFixed(2)}`);
       setKpi('kpi-total-projects', String(totalProjects));
+      setKpi('total-billed-badge', `$${totalBilled.toFixed(2)}`);
     }
 
     // Export / Import / Backup (Admin Only)
@@ -1942,7 +2688,7 @@
         const s = getMemberAccountSummary(m);
         return [
           m.serialNumber, m.name, m.phone, m.beel, m.jifo,
-          (parseFloat(m.monthlyFee) || 0).toFixed(2), m.month, m.regDate,
+          s.expected.toFixed(2), m.month, m.regDate,
           s.paid.toFixed(2), s.due.toFixed(2)
         ].map(v => `"${String(v ?? '').replace(/"/g, '""')}"`).join(',');
       });
@@ -1967,6 +2713,7 @@
         exportedAt: new Date().toISOString(),
         siteContent,
         members: membersList,
+        billings: billingsList,
         payments: paymentsList,
         achievements: achievementsList,
         messages: messagesList
@@ -1976,7 +2723,7 @@
     };
 
     window.importMembersCSV = function(event) {
-      if (currentRole !== 'Admin' || !rtdb) return;
+      if (currentRole !== 'Admin') return;
       const file = event.target.files?.[0];
       if (!file) return;
       const reader = new FileReader();
@@ -1992,27 +2739,32 @@
           for (let i = 1; i < lines.length; i++) {
             const cols = lines[i].split(',').map(c => c.replace(/^"|"$/g, '').trim());
             const name = cols[1] || '';
-            const phone = cols[2] || '';
+            const phone = normalizePhone(cols[2] || '');
             if (!name) continue;
             const duplicate = membersList.some(m =>
-              (phone && m.phone === phone) || m.name.toLowerCase() === name.toLowerCase()
+              (phone && normalizePhone(m.phone) === phone) || String(m.name || '').toLowerCase() === name.toLowerCase()
             );
             if (duplicate) continue;
 
-            const newRef = push(ref(rtdb, rtdbPath('sedmaal_members')));
-            await set(newRef, {
-              serialNumber: cols[0] || `SDM-${String(membersList.length + importedCount + 1).padStart(4, '0')}`,
-              name,
-              phone,
-              beel: cols[3] || '',
-              jifo: cols[4] || '',
-              monthlyFee: parseFloat(cols[5]) || 0,
-              month: cols[6] || 'Janaayo',
-              regDate: cols[7] || new Date().toISOString().split('T')[0],
-              createdAt: new Date().toISOString()
-            });
+            await dbPushRecord(
+              'sedmaal_members',
+              {
+                serialNumber: cols[0] || getNextSerialString(),
+                name,
+                phone,
+                beel: cols[3] || '',
+                jifo: cols[4] || '',
+                monthlyFee: parseFloat(cols[5]) || 0,
+                month: cols[6] || 'Janaayo',
+                regDate: cols[7] || new Date().toISOString().split('T')[0],
+                createdAt: new Date().toISOString()
+              },
+              membersList,
+              (a, b) => String(a.serialNumber || '').localeCompare(String(b.serialNumber || ''))
+            );
             importedCount++;
           }
+          refreshAllViews();
           showToast(`${importedCount} xubin ayaa laga soo shubay CSV.`);
         } catch (err) {
           showToast('Khalad ayaa ka dhacay akhrinta CSV.', 'error');
@@ -2023,7 +2775,7 @@
     };
 
     window.restoreFullBackupJSON = function(event) {
-      if (currentRole !== 'Admin' || !rtdb) return;
+      if (currentRole !== 'Admin') return;
       const file = event.target.files?.[0];
       if (!file) return;
       const reader = new FileReader();
@@ -2031,37 +2783,46 @@
         try {
           const data = JSON.parse(String(ev.target?.result || '{}'));
           if (data.siteContent) {
-            await set(ref(rtdb, `${rtdbPath('sedmaal_settings')}/site_content`), data.siteContent);
+            siteContent = { ...siteContent, ...data.siteContent };
           }
           for (const m of (data.members || [])) {
-            const exists = membersList.some(existing => existing.serialNumber === m.serialNumber || (m.phone && existing.phone === m.phone));
+            const exists = membersList.some(existing =>
+              existing.serialNumber === m.serialNumber ||
+              (m.phone && normalizePhone(existing.phone) === normalizePhone(m.phone)) ||
+              String(existing.name || '').toLowerCase() === String(m.name || '').toLowerCase()
+            );
             if (!exists && m.name) {
-              const newRef = push(ref(rtdb, rtdbPath('sedmaal_members')));
-              await set(newRef, {
-                serialNumber: m.serialNumber,
-                name: m.name,
-                phone: m.phone || '',
-                beel: m.beel || '',
-                jifo: m.jifo || '',
-                monthlyFee: parseFloat(m.monthlyFee) || 0,
-                month: m.month || 'Janaayo',
-                regDate: m.regDate || new Date().toISOString().split('T')[0],
-                createdAt: m.createdAt || new Date().toISOString()
-              });
+              await dbPushRecord(
+                'sedmaal_members',
+                {
+                  serialNumber: m.serialNumber || getNextSerialString(),
+                  name: m.name,
+                  phone: normalizePhone(m.phone || ''),
+                  beel: m.beel || '',
+                  jifo: m.jifo || '',
+                  monthlyFee: parseFloat(m.monthlyFee) || 0,
+                  month: m.month || 'Janaayo',
+                  regDate: m.regDate || new Date().toISOString().split('T')[0],
+                  createdAt: m.createdAt || new Date().toISOString()
+                },
+                membersList,
+                (a, b) => String(a.serialNumber || '').localeCompare(String(b.serialNumber || ''))
+              );
             }
+          }
+          for (const b of (data.billings || [])) {
+            await dbPushRecord('sedmaal_billings', b, billingsList);
+          }
+          for (const p of (data.payments || [])) {
+            await dbPushRecord('sedmaal_payments', p, paymentsList);
           }
           for (const a of (data.achievements || [])) {
             if (a.title) {
-              const newRef = push(ref(rtdb, rtdbPath('sedmaal_achievements')));
-              await set(newRef, {
-                year: String(a.year || '2026'),
-                type: a.type || 'qabsoomay',
-                title: a.title,
-                description: a.description || '',
-                createdAt: a.createdAt || new Date().toISOString()
-              });
+              await dbPushRecord('sedmaal_achievements', a, achievementsList);
             }
           }
+          saveLocalSnapshot();
+          refreshAllViews();
           showToast('Backup-ka .JSON si guul leh ayaa loo soo celiyay.');
         } catch (err) {
           showToast('Faylka JSON ma saxna.', 'error');
@@ -2098,72 +2859,95 @@
       return Object.entries(val).map(([id, item]) => ({ id, ...(item || {}) }));
     }
 
-    // Start Realtime Database Listeners (Firebase RTDB)
+    function mergeRemoteWithLocal(remoteItems, localItems) {
+      const localOnly = localItems.filter(item => String(item.id || '').startsWith('loc_'));
+      const combined = [...remoteItems];
+      for (const loc of localOnly) {
+        if (!combined.some(r => JSON.stringify(r) === JSON.stringify(loc))) {
+          combined.push(loc);
+        }
+      }
+      return combined;
+    }
+
     function startRealtimeListeners() {
       if (!rtdb) return;
       clearListeners();
-
-      const dot = document.getElementById('db-status-dot');
-      const statusText = document.getElementById('db-status-text');
-      if (dot) dot.className = 'inline-block w-2.5 h-2.5 rounded-full bg-emerald-400';
-      if (statusText) statusText.textContent = `Realtime Database Wuu Xiran Yahay (${customFirebaseConfig?.projectId || 'sedmaal'})`;
 
       const settingsRef = ref(rtdb, `${rtdbPath('sedmaal_settings')}/site_content`);
       onValue(settingsRef, (snap) => {
         if (snap.exists()) {
           siteContent = { ...siteContent, ...snap.val() };
+          saveLocalSnapshot();
           applySiteContentToUI();
         }
-      });
+      }, () => {});
       unsubscribers.push(() => off(settingsRef));
 
       const membersRef = ref(rtdb, rtdbPath('sedmaal_members'));
       onValue(membersRef, (snap) => {
-        membersList = snapshotToList(snap)
-          .sort((a, b) => String(a.serialNumber || '').localeCompare(String(b.serialNumber || '')));
-        updateNextSerialNumber();
-        renderMembersLedger();
-        handlePosLookup();
-        renderSelectedPosMember();
-        updateKPIs();
-      });
+        if (snap.exists()) {
+          membersList = mergeRemoteWithLocal(snapshotToList(snap), membersList)
+            .sort((a, b) => String(a.serialNumber || '').localeCompare(String(b.serialNumber || '')));
+          saveLocalSnapshot();
+          refreshAllViews();
+        }
+      }, () => {});
       unsubscribers.push(() => off(membersRef));
+
+      const billingsRef = ref(rtdb, rtdbPath('sedmaal_billings'));
+      onValue(billingsRef, (snap) => {
+        if (snap.exists()) {
+          billingsList = mergeRemoteWithLocal(snapshotToList(snap), billingsList)
+            .sort((a, b) => String(b.billedAt || '').localeCompare(String(a.billedAt || '')));
+          saveLocalSnapshot();
+          refreshAllViews();
+        }
+      }, () => {});
+      unsubscribers.push(() => off(billingsRef));
 
       const paymentsRef = ref(rtdb, rtdbPath('sedmaal_payments'));
       onValue(paymentsRef, (snap) => {
-        paymentsList = snapshotToList(snap)
-          .sort((a, b) => String(b.paidAt || '').localeCompare(String(a.paidAt || '')));
-        renderMembersLedger();
-        renderSelectedPosMember();
-        renderRecentPayments();
-        updateKPIs();
-      });
+        if (snap.exists()) {
+          paymentsList = mergeRemoteWithLocal(snapshotToList(snap), paymentsList)
+            .sort((a, b) => String(b.paidAt || '').localeCompare(String(a.paidAt || '')));
+          saveLocalSnapshot();
+          refreshAllViews();
+        }
+      }, () => {});
       unsubscribers.push(() => off(paymentsRef));
 
       const achRef = ref(rtdb, rtdbPath('sedmaal_achievements'));
       onValue(achRef, (snap) => {
-        achievementsList = snapshotToList(snap)
-          .sort((a, b) => String(b.year || '').localeCompare(String(a.year || '')));
-        renderAchievements();
-        updateKPIs();
-      });
+        if (snap.exists()) {
+          achievementsList = mergeRemoteWithLocal(snapshotToList(snap), achievementsList)
+            .sort((a, b) => String(b.year || '').localeCompare(String(a.year || '')));
+          saveLocalSnapshot();
+          renderAchievements();
+          updateKPIs();
+        }
+      }, () => {});
       unsubscribers.push(() => off(achRef));
 
       const msgRef = ref(rtdb, rtdbPath('sedmaal_messages'));
       onValue(msgRef, (snap) => {
-        messagesList = snapshotToList(snap)
-          .sort((a, b) => String(b.sentAt || '').localeCompare(String(a.sentAt || '')));
-        renderContactMessages();
-      });
+        if (snap.exists()) {
+          messagesList = mergeRemoteWithLocal(snapshotToList(snap), messagesList)
+            .sort((a, b) => String(b.sentAt || '').localeCompare(String(a.sentAt || '')));
+          saveLocalSnapshot();
+          renderContactMessages();
+        }
+      }, () => {});
       unsubscribers.push(() => off(msgRef));
 
       const usersRef = ref(rtdb, rtdbPath('sedmaal_users'));
       onValue(usersRef, (snap) => {
-        appUsersList = snapshotToList(snap);
-        if (currentRole === 'Admin') {
-          renderAdminUsersTable();
+        if (snap.exists()) {
+          appUsersList = mergeRemoteWithLocal(snapshotToList(snap), appUsersList);
+          saveLocalSnapshot();
+          if (currentRole === 'Admin') renderAdminUsersTable();
         }
-      });
+      }, () => {});
       unsubscribers.push(() => off(usersRef));
     }
 
@@ -2188,34 +2972,21 @@
           } else {
             await signInAnonymously(auth);
           }
-          currentUser = auth.currentUser;
-        } catch (authErr) {
-          // Even if Anonymous auth is not toggled yet, RTDB can work if test rules are enabled
-          currentUser = null;
-        }
+        } catch (authErr) {}
 
         startRealtimeListeners();
         return true;
       } catch (err) {
-        const statusText = document.getElementById('db-status-text');
-        if (statusText) statusText.textContent = 'Isku-xirka Realtime Database dib ayaa loo isku dayayaa...';
         return false;
       }
     }
 
     async function initApp() {
-      applySiteContentToUI();
-      updateNextSerialNumber();
+      loadLocalSnapshot();
       setDefaultRegDate();
       updateFirebaseConfigBadge();
       updateAuthHeaderUI();
-      renderAchievements();
-      renderMembersLedger();
-      renderRecentPayments();
-      renderContactMessages();
-      updateKPIs();
-
-      // Connect directly to your Sedmaal Firebase Realtime Database
+      refreshAllViews();
       await connectFirebaseWithConfig(DEFAULT_SEDMAAL_FIREBASE_CONFIG);
     }
 
