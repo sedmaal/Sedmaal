@@ -105,26 +105,29 @@
         </div>
 
         <!-- Desktop Navigation -->
-        <nav class="hidden lg:flex items-center gap-1.5" aria-label="Main Navigation">
-          <button type="button" data-tab="home" onclick="switchTab('home')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-active">
+        <nav class="hidden lg:flex items-center gap-1" aria-label="Main Navigation">
+          <button type="button" data-tab="home" onclick="switchTab('home')" class="nav-tab px-3 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-active">
             Boga Hore
           </button>
-          <button type="button" data-tab="achievements" onclick="switchTab('achievements')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
+          <button type="button" data-tab="achievements" onclick="switchTab('achievements')" class="nav-tab px-3 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
             Waxqabadka &amp; Mustaqbalka
           </button>
-          <button type="button" data-tab="register" onclick="switchTab('register')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
+          <button type="button" data-tab="register" onclick="switchTab('register')" class="nav-tab px-3 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
             Diiwaangelinta Xubnaha
           </button>
-          <button type="button" data-tab="payments" onclick="switchTab('payments')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
+          <button type="button" data-tab="payments" onclick="switchTab('payments')" class="nav-tab px-3 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
             Lacag Bixinta (POS)
           </button>
-          <button type="button" data-tab="about" onclick="switchTab('about')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
+          <button type="button" data-tab="expenses" onclick="switchTab('expenses')" class="nav-tab px-3 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
+            Qarash Bixinta
+          </button>
+          <button type="button" data-tab="about" onclick="switchTab('about')" class="nav-tab px-3 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
             Nagu Saabsan
           </button>
-          <button type="button" data-tab="contact" onclick="switchTab('contact')" class="nav-tab px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
+          <button type="button" data-tab="contact" onclick="switchTab('contact')" class="nav-tab px-3 py-2 rounded-xl text-xs font-bold transition cursor-pointer tab-btn-inactive">
             Nagala Soo Xiriir
           </button>
-          <button type="button" id="nav-admin-btn" data-tab="admin" onclick="switchTab('admin')" class="nav-tab hidden px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer bg-harvest-100 text-harvest-700 hover:bg-harvest-500 hover:text-white border border-harvest-500/30">
+          <button type="button" id="nav-admin-btn" data-tab="admin" onclick="switchTab('admin')" class="nav-tab hidden px-3 py-2 rounded-xl text-xs font-bold transition cursor-pointer bg-harvest-100 text-harvest-700 hover:bg-harvest-500 hover:text-white border border-harvest-500/30">
             Maamulka &amp; Maareynta
           </button>
         </nav>
@@ -144,6 +147,7 @@
       <button type="button" data-tab="achievements" onclick="switchTab('achievements'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:bg-sedmaal-50 cursor-pointer">Waxqabadka &amp; Mustaqbalka</button>
       <button type="button" data-tab="register" onclick="switchTab('register'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:bg-sedmaal-50 cursor-pointer">Diiwaangelinta Xubnaha</button>
       <button type="button" data-tab="payments" onclick="switchTab('payments'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:bg-sedmaal-50 cursor-pointer">Lacag Bixinta (POS)</button>
+      <button type="button" data-tab="expenses" onclick="switchTab('expenses'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:bg-sedmaal-50 cursor-pointer">Qarash Bixinta</button>
       <button type="button" data-tab="about" onclick="switchTab('about'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:bg-sedmaal-50 cursor-pointer">Nagu Saabsan</button>
       <button type="button" data-tab="contact" onclick="switchTab('contact'); toggleMobileMenu();" class="mobile-nav-tab w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold text-slate-700 hover:bg-sedmaal-50 cursor-pointer">Nagala Soo Xiriir</button>
       <button type="button" id="mobile-nav-admin-btn" data-tab="admin" onclick="switchTab('admin'); toggleMobileMenu();" class="mobile-nav-tab hidden w-full text-left px-4 py-2.5 rounded-xl text-sm font-bold bg-harvest-100 text-harvest-700 cursor-pointer">Maamulka &amp; Maareynta</button>
@@ -173,6 +177,9 @@
             </button>
             <button id="home-btn-pos" type="button" disabled title="Fadlan gal (Login) si aad u isticmaasho Bixinta Lacagta (POS)" class="px-5 py-3 rounded-xl bg-white/25 text-white/60 border border-white/20 font-extrabold text-sm cursor-not-allowed select-none transition">
               &#128274; Bixinta Lacagta (POS)
+            </button>
+            <button id="home-btn-expenses" type="button" disabled title="Fadlan gal (Login) User ama Admin si aad u isticmaasho Qarash Bixinta" class="px-5 py-3 rounded-xl bg-white/25 text-white/60 border border-white/20 font-extrabold text-sm cursor-not-allowed select-none transition">
+              &#128274; Qarash Bixinta
             </button>
             <button type="button" onclick="switchTab('achievements')" class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-sm transition cursor-pointer">
               Waxqabadka &amp; Mustaqbalka
@@ -223,7 +230,7 @@
       </div>
 
       <!-- Live KPI Cards -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+      <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-5 gap-4">
         <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
           <div class="flex items-center justify-between">
             <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Tirada Xubnaha</span>
@@ -235,11 +242,29 @@
 
         <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
           <div class="flex items-center justify-between">
-            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Lacagta La Bixiyay</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Daqliga Soo Galay</span>
             <span class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold">&#9989;</span>
           </div>
           <div id="kpi-total-paid" class="text-3xl font-black text-emerald-700 mt-2">$0.00</div>
           <p class="text-xs text-slate-500 mt-1">Wadarta guud ee lacagaha la qabtay</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Qarashaadka Baxay</span>
+            <span class="w-9 h-9 rounded-xl bg-rose-100 text-rose-800 flex items-center justify-center font-bold">&#128184;</span>
+          </div>
+          <div id="kpi-total-expenses" class="text-3xl font-black text-rose-700 mt-2">$0.00</div>
+          <p class="text-xs text-slate-500 mt-1">Qarash ka baxay daqliga (shey, koronto, biyo...)</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Haraaga Khasnadda</span>
+            <span class="w-9 h-9 rounded-xl bg-sky-100 text-sky-800 flex items-center justify-center font-bold">&#128176;</span>
+          </div>
+          <div id="kpi-net-balance" class="text-3xl font-black text-sky-900 mt-2">$0.00</div>
+          <p class="text-xs text-slate-500 mt-1">Daqliga ka dib qarash bixinta</p>
         </div>
 
         <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
@@ -249,15 +274,6 @@
           </div>
           <div id="kpi-total-due" class="text-3xl font-black text-harvest-700 mt-2">$0.00</div>
           <p class="text-xs text-slate-500 mt-1">Haraaga fee-ga &amp; dalacadda bilaha</p>
-        </div>
-
-        <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Mashaariicda Sanadka</span>
-            <span class="w-9 h-9 rounded-xl bg-sky-100 text-sky-800 flex items-center justify-center font-bold">&#128200;</span>
-          </div>
-          <div id="kpi-total-projects" class="text-3xl font-black text-slate-900 mt-2">0</div>
-          <p class="text-xs text-slate-500 mt-1">Waxqabadkii &amp; qorshaha mustaqbalka</p>
         </div>
       </div>
 
@@ -688,7 +704,219 @@
       </div>
     </section>
 
-    <!-- ==================== 5. NAGU SAABSAN ==================== -->
+    <!-- ==================== 5. QARASH BIXINTA (EXPENSES FROM REVENUE) ==================== -->
+    <section id="tab-expenses" class="tab-panel hidden space-y-6">
+      <div id="expenses-inactive-banner" class="hidden rounded-2xl border border-amber-300 bg-amber-50 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <p class="text-xs sm:text-sm font-bold text-amber-900">
+          &#128274; Bogga Qarash Bixinta waa Inactive marka Public la yahay. Fadlan gal (Login) akoon <strong>User</strong> ama <strong>Admin</strong> ah si aad u maamusho qarashaadka ka baxa daqliga.
+        </p>
+        <button type="button" onclick="openLoginModal()" class="px-4 py-2 rounded-xl bg-sedmaal-700 hover:bg-sedmaal-800 text-white text-xs font-extrabold cursor-pointer shrink-0">
+          &#128273; Gal (Login)
+        </button>
+      </div>
+
+      <!-- Revenue & Treasury Balance Strip -->
+      <div id="expenses-treasury-cards" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="bg-white rounded-2xl p-5 border border-emerald-200/80 shadow-sm">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Wadarta Daqliga Soo Galay</span>
+          <div id="exp-kpi-income" class="text-2xl sm:text-3xl font-black text-emerald-800 mt-1.5">$0.00</div>
+          <p class="text-xs text-slate-500 mt-1">Lacagaha xubnaha ee soo xarooday</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-rose-200/80 shadow-sm">
+          <span class="text-xs font-bold uppercase tracking-wider text-rose-700">Wadarta Qarashaadka Baxay</span>
+          <div id="exp-kpi-spent" class="text-2xl sm:text-3xl font-black text-rose-700 mt-1.5">$0.00</div>
+          <p class="text-xs text-slate-500 mt-1">Dhammaan qarashaadka laga jaray daqliga</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-sky-200/80 shadow-sm">
+          <span class="text-xs font-bold uppercase tracking-wider text-sky-700">Haraaga Daqliga ee Khasnadda</span>
+          <div id="exp-kpi-balance" class="text-2xl sm:text-3xl font-black text-sky-900 mt-1.5">$0.00</div>
+          <p class="text-xs text-slate-500 mt-1">Lacagta hadda diyaarka u ah qarash bixinta</p>
+        </div>
+      </div>
+
+      <!-- Expense Entry & Voucher Grid -->
+      <div id="expenses-content-grid" class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left Expense Form -->
+        <div class="lg:col-span-7 bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+            <div>
+              <h2 class="text-2xl font-extrabold text-sedmaal-900">Diiwaangelinta Qarash Bixinta</h2>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+                Qarash kasta oo halkan laga diiwaangeliyo wuxuu si toos ah uga go'ayaa <strong>daqliga iskaashatada</strong> (sida soo gadasho shey, xallinta arrin caam ah, koronto, biyo, iwm).
+              </p>
+            </div>
+            <span class="text-xs font-black px-3 py-1 rounded-full bg-rose-50 text-rose-800 border border-rose-200">
+              Voucher: <span id="exp-voucher-preview">EXP-0001</span>
+            </span>
+          </div>
+
+          <form onsubmit="handleRecordExpense(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Nooca Qarashka (Category) *</label>
+              <select id="exp-category" required class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm font-semibold bg-white focus:outline-none focus:ring-2 focus:ring-sedmaal-600">
+                <option value="Soo Gadasho Shey / Qalab">Soo Gadasho Shey / Qalab</option>
+                <option value="Xallinta Arrin Caam Ah / Taageero">Xallinta Arrin Caam Ah / Taageero</option>
+                <option value="Koronto">Koronto</option>
+                <option value="Biyo">Biyo</option>
+                <option value="Kiro / Xafiis & Bakhaar">Kiro / Xafiis &amp; Bakhaar</option>
+                <option value="Gaadiid & Sahay">Gaadiid &amp; Sahay</option>
+                <option value="Qarash Kale oo Guud">Qarash Kale oo Guud</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Qaddarka Qarashka ($) *</label>
+              <input id="exp-amount" type="number" step="0.01" min="0.01" required placeholder="Tusaale: 50.00" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm font-bold focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Ujeedada / Sheyga La Soo Gaday *</label>
+              <input id="exp-title" type="text" required placeholder="Tusaale: Biilka Korontada Bisha ama Soo gadasho qalab" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Qofka / Meesha La Siiyay *</label>
+              <input id="exp-recipient" type="text" required placeholder="Magaca qofka ama shirkadda la siiyay" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Bisha *</label>
+              <select id="exp-month" class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm font-semibold bg-white focus:outline-none focus:ring-2 focus:ring-sedmaal-600">
+                <option value="Janaayo">Janaayo</option>
+                <option value="Febraayo">Febraayo</option>
+                <option value="Maarso">Maarso</option>
+                <option value="Abriil">Abriil</option>
+                <option value="Maajo">Maajo</option>
+                <option value="Juun">Juun</option>
+                <option value="Luulyo">Luulyo</option>
+                <option value="Agoosto">Agoosto</option>
+                <option value="Sebteembar">Sebteembar</option>
+                <option value="Oktoobar">Oktoobar</option>
+                <option value="Nofeembar">Nofeembar</option>
+                <option value="Disembar">Disembar</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Taariikhda *</label>
+              <input id="exp-date" type="date" required class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
+            </div>
+
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-bold text-slate-700 mb-1">Faahfaahin Dheeraad Ah (Ikhtiyaari)</label>
+              <input id="exp-notes" type="text" placeholder="Sharaxaad kooban oo ku saabsan qarashka..." class="w-full rounded-xl border border-slate-300 px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
+            </div>
+
+            <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-3 pt-1">
+              <span class="text-xs text-slate-500">
+                * Qarashka waxaa si toos ah looga jarayaa <strong>Daqliga Khasnadda</strong>.
+              </span>
+              <button id="btn-submit-expense" type="submit" class="px-6 py-3 rounded-xl bg-rose-700 hover:bg-rose-800 text-white font-extrabold text-sm shadow-md transition cursor-pointer">
+                &#128184; Bixi &amp; Ka Jar Daqliga
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right Expense Receipt Voucher -->
+        <div class="lg:col-span-5 space-y-6">
+          <div id="expense-receipt-card" class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm space-y-4">
+            <div class="flex items-center justify-between border-b border-dashed border-slate-300 pb-3">
+              <div>
+                <span class="text-xs font-extrabold uppercase text-rose-700">Warqadda Qarash Bixinta (Voucher)</span>
+                <h3 class="text-base font-black text-slate-900">Iskaashatada Sedmaal</h3>
+              </div>
+              <button id="btn-print-expense-receipt" type="button" onclick="window.print()" class="no-print px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold text-slate-700 cursor-pointer">
+                &#128424; Daabac
+              </button>
+            </div>
+            <div id="expense-receipt-body" class="text-xs space-y-2 text-slate-600">
+              <p class="italic text-slate-400">Diiwaangeli qarash si warqadda qarash bixintu (Voucher) u soo baxdo.</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm space-y-3">
+            <h3 class="text-base font-extrabold text-sedmaal-900">Qaybaha Qarashaadka Ugu Badan</h3>
+            <div id="expense-category-breakdown" class="space-y-2 text-xs"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Expenses Ledger Table -->
+      <div id="expenses-ledger-card" class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm space-y-4">
+        <div class="flex flex-col xl:flex-row xl:items-center justify-between gap-3">
+          <div>
+            <h3 class="text-lg font-extrabold text-sedmaal-900">Diiwaanka Dhammaan Qarashaadka Baxay</h3>
+            <p class="text-xs text-slate-500">Ka raadi Ujeedada, Qofka la siiyay, Voucher-ka, Nooca qarashka ama Bisha.</p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+            <input id="exp-search-input" oninput="renderExpensesLedger()" type="text" placeholder="Raadi ujeedo, qof, EXP..." class="rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-sedmaal-600" />
+            <select id="exp-category-filter" onchange="renderExpensesLedger()" class="rounded-xl border border-slate-300 px-3 py-2 text-sm font-semibold bg-white focus:outline-none focus:ring-2 focus:ring-sedmaal-600">
+              <option value="ALL">Dhammaan Noocyada</option>
+              <option value="Soo Gadasho Shey / Qalab">Soo Gadasho Shey / Qalab</option>
+              <option value="Xallinta Arrin Caam Ah / Taageero">Xallinta Arrin Caam Ah / Taageero</option>
+              <option value="Koronto">Koronto</option>
+              <option value="Biyo">Biyo</option>
+              <option value="Kiro / Xafiis & Bakhaar">Kiro / Xafiis &amp; Bakhaar</option>
+              <option value="Gaadiid & Sahay">Gaadiid &amp; Sahay</option>
+              <option value="Qarash Kale oo Guud">Qarash Kale oo Guud</option>
+            </select>
+            <select id="exp-month-filter" onchange="renderExpensesLedger()" class="rounded-xl border border-slate-300 px-3 py-2 text-sm font-semibold bg-white focus:outline-none focus:ring-2 focus:ring-sedmaal-600">
+              <option value="ALL">Dhammaan Bilaha</option>
+              <option value="Janaayo">Janaayo</option>
+              <option value="Febraayo">Febraayo</option>
+              <option value="Maarso">Maarso</option>
+              <option value="Abriil">Abriil</option>
+              <option value="Maajo">Maajo</option>
+              <option value="Juun">Juun</option>
+              <option value="Luulyo">Luulyo</option>
+              <option value="Agoosto">Agoosto</option>
+              <option value="Sebteembar">Sebteembar</option>
+              <option value="Oktoobar">Oktoobar</option>
+              <option value="Nofeembar">Nofeembar</option>
+              <option value="Disembar">Disembar</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 rounded-2xl bg-rose-50/70 border border-rose-200/80 p-3.5 text-xs">
+          <div>
+            <span class="block font-bold text-slate-500">Tirada Qarashaadka La Helay</span>
+            <span id="exp-filter-count" class="text-base font-black text-slate-950">0</span>
+          </div>
+          <div>
+            <span class="block font-bold text-slate-500">Wadarta Qarashaadka Muuqda</span>
+            <span id="exp-filter-sum" class="text-base font-black text-rose-700">$0.00</span>
+          </div>
+          <div class="col-span-2 sm:col-span-1">
+            <span class="block font-bold text-slate-500">Haraaga Daqliga Guud</span>
+            <span id="exp-filter-net" class="text-base font-black text-sky-900">$0.00</span>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-slate-200">
+          <table class="min-w-full divide-y divide-slate-200 text-left text-xs sm:text-sm">
+            <thead class="bg-slate-50 text-slate-700 font-bold">
+              <tr>
+                <th class="px-3.5 py-3">Voucher</th>
+                <th class="px-3.5 py-3">Nooca Qarashka</th>
+                <th class="px-3.5 py-3">Ujeedada / Sheyga</th>
+                <th class="px-3.5 py-3">Qofka / Meesha</th>
+                <th class="px-3.5 py-3">Bisha &amp; Taariikhda</th>
+                <th class="px-3.5 py-3">Diyaariyay</th>
+                <th class="px-3.5 py-3 text-right">Qaddarka</th>
+                <th class="px-3.5 py-3 text-center">Hawlo</th>
+              </tr>
+            </thead>
+            <tbody id="expenses-table-body" class="divide-y divide-slate-100 bg-white"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. NAGU SAABSAN ==================== -->
     <section id="tab-about" class="tab-panel hidden space-y-6">
       <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm space-y-6">
         <div class="border-b border-slate-100 pb-4">
@@ -714,7 +942,7 @@
       </div>
     </section>
 
-    <!-- ==================== 6. NAGALA SOO XIRIIR ==================== -->
+    <!-- ==================== 7. NAGALA SOO XIRIIR ==================== -->
     <section id="tab-contact" class="tab-panel hidden space-y-6">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
         <div class="lg:col-span-6 bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm space-y-4">
@@ -749,7 +977,7 @@
       </div>
     </section>
 
-    <!-- ==================== 7. MAAMULKA & MAAREYNTA (ADMIN ONLY) ==================== -->
+    <!-- ==================== 8. MAAMULKA & MAAREYNTA (ADMIN ONLY) ==================== -->
     <section id="tab-admin" class="tab-panel hidden space-y-6">
       <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm">
         <h2 class="text-2xl font-extrabold text-sedmaal-900">Maamulka &amp; Maareynta (Admin Panel)</h2>
@@ -908,6 +1136,9 @@
           </button>
           <button type="button" onclick="exportPaymentsCSV()" class="px-4 py-2.5 rounded-xl bg-sky-700 hover:bg-sky-800 text-white text-xs font-extrabold cursor-pointer">
             &#11015; Export Lacagaha (CSV/Excel)
+          </button>
+          <button type="button" onclick="exportExpensesCSV()" class="px-4 py-2.5 rounded-xl bg-rose-700 hover:bg-rose-800 text-white text-xs font-extrabold cursor-pointer">
+            &#11015; Export Qarashaadka (CSV/Excel)
           </button>
           <button type="button" onclick="downloadFullBackupJSON()" class="px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-900 text-white text-xs font-extrabold cursor-pointer">
             &#128190; Full Backup (.JSON)
@@ -1144,6 +1375,7 @@
     // Live Application State
     let membersList = [];
     let paymentsList = [];
+    let expensesList = [];
     let billingsList = [];
     let achievementsList = [];
     let messagesList = [];
@@ -1170,6 +1402,7 @@
           siteContent,
           membersList,
           paymentsList,
+          expensesList,
           billingsList,
           achievementsList,
           messagesList,
@@ -1186,6 +1419,7 @@
         if (parsed.siteContent) siteContent = { ...siteContent, ...parsed.siteContent };
         if (Array.isArray(parsed.membersList)) membersList = parsed.membersList;
         if (Array.isArray(parsed.paymentsList)) paymentsList = parsed.paymentsList;
+        if (Array.isArray(parsed.expensesList)) expensesList = parsed.expensesList;
         if (Array.isArray(parsed.billingsList)) billingsList = parsed.billingsList;
         if (Array.isArray(parsed.achievementsList)) achievementsList = parsed.achievementsList;
         if (Array.isArray(parsed.messagesList)) messagesList = parsed.messagesList;
@@ -1206,9 +1440,7 @@
         try {
           const newRef = push(ref(rtdb, rtdbPath(nodeName)));
           await set(newRef, payload);
-        } catch (err) {
-          // Keep instant local record even if RTDB write rules restrict remote write
-        }
+        } catch (err) {}
       }
       return record;
     }
@@ -1243,11 +1475,14 @@
       applySiteContentToUI();
       populateBillMemberSelect();
       updateNextSerialNumber();
+      updateNextExpenseVoucher();
       renderMembersLedger();
       renderDirectoryModal();
       handlePosLookup();
       renderSelectedPosMember();
       renderRecentPayments();
+      renderExpensesLedger();
+      renderExpenseCategoryBreakdown();
       renderAchievements();
       renderContactMessages();
       updateKPIs();
@@ -1308,6 +1543,10 @@
         showToast('Bogga Lacag Bixinta (POS) waa Inactive marka Public la yahay — fadlan gal (Login).', 'warning');
       }
 
+      if (tabName === 'expenses' && currentRole === 'Public') {
+        showToast('Bogga Qarash Bixinta waa Inactive marka Public la yahay — fadlan gal (Login) User ama Admin.', 'warning');
+      }
+
       document.querySelectorAll('.tab-panel').forEach(panel => {
         panel.classList.add('hidden');
       });
@@ -1339,6 +1578,13 @@
         handlePosLookup();
         renderSelectedPosMember();
         renderRecentPayments();
+      }
+      if (tabName === 'expenses') {
+        updateNextExpenseVoucher();
+        setDefaultExpenseDate();
+        updateKPIs();
+        renderExpensesLedger();
+        renderExpenseCategoryBreakdown();
       }
       if (tabName === 'admin' && currentRole === 'Admin') {
         populateFirebaseForm();
@@ -1608,6 +1854,7 @@
       const topAddUserBtn = document.getElementById('btn-top-add-user');
       const homeCreateCard = document.getElementById('home-create-user-card');
       const homePosBtn = document.getElementById('home-btn-pos');
+      const homeExpBtn = document.getElementById('home-btn-expenses');
       const billingCard = document.getElementById('monthly-billing-card');
       const billingSubtitle = document.getElementById('monthly-billing-subtitle');
       const billMemberSel = document.getElementById('bill-member-select');
@@ -1630,6 +1877,26 @@
       const posReceiptCard = document.getElementById('pos-receipt-card');
       const posPrintBtn = document.getElementById('btn-print-receipt');
       const posReceiptBody = document.getElementById('pos-receipt-body');
+
+      // Expenses Elements (Under User & Admin)
+      const expensesBanner = document.getElementById('expenses-inactive-banner');
+      const expensesTreasury = document.getElementById('expenses-treasury-cards');
+      const expensesGrid = document.getElementById('expenses-content-grid');
+      const expensesLedgerCard = document.getElementById('expenses-ledger-card');
+      const expCatSel = document.getElementById('exp-category');
+      const expAmtInp = document.getElementById('exp-amount');
+      const expTitleInp = document.getElementById('exp-title');
+      const expRecipInp = document.getElementById('exp-recipient');
+      const expMonthSel = document.getElementById('exp-month');
+      const expDateInp = document.getElementById('exp-date');
+      const expNotesInp = document.getElementById('exp-notes');
+      const expSubmitBtn = document.getElementById('btn-submit-expense');
+      const expPrintBtn = document.getElementById('btn-print-expense-receipt');
+      const expReceiptBody = document.getElementById('expense-receipt-body');
+      const expSearchInp = document.getElementById('exp-search-input');
+      const expCatFilter = document.getElementById('exp-category-filter');
+      const expMonthFilter = document.getElementById('exp-month-filter');
+
       const modalCreateBtn = document.getElementById('btn-login-modal-create');
       const modalCreateBox = document.getElementById('modal-create-account-box');
       const desktopAdminBtn = document.getElementById('nav-admin-btn');
@@ -1698,6 +1965,28 @@
         posReceiptBody.innerHTML = `<p class="italic text-slate-400">Dooro xubin oo qabo lacag si rasiidku u soo baxo.</p>`;
       }
 
+      // Expenses Access Control (User & Admin Active, Public Inactive)
+      if (expensesBanner) expensesBanner.classList.toggle('hidden', isLoggedIn);
+      if (expensesTreasury) expensesTreasury.classList.toggle('opacity-60', !isLoggedIn);
+      if (expensesGrid) expensesGrid.classList.toggle('opacity-60', !isLoggedIn);
+      if (expensesLedgerCard) expensesLedgerCard.classList.toggle('opacity-60', !isLoggedIn);
+      [expCatSel, expAmtInp, expTitleInp, expRecipInp, expMonthSel, expDateInp, expNotesInp, expSubmitBtn, expSearchInp, expCatFilter, expMonthFilter].forEach(el => {
+        if (!el) return;
+        el.disabled = !isLoggedIn;
+        el.classList.toggle('cursor-not-allowed', !isLoggedIn);
+        el.classList.toggle('bg-slate-100', !isLoggedIn);
+      });
+      if (expPrintBtn) {
+        expPrintBtn.disabled = !isLoggedIn;
+        expPrintBtn.classList.toggle('cursor-not-allowed', !isLoggedIn);
+        expPrintBtn.classList.toggle('opacity-50', !isLoggedIn);
+      }
+      if (!isLoggedIn && expReceiptBody) {
+        expReceiptBody.innerHTML = `<p class="font-semibold text-amber-800">&#128274; Warqadda Qarash Bixinta waa Inactive marka Public la yahay. Fadlan gal (Login) User ama Admin.</p>`;
+      } else if (isLoggedIn && expReceiptBody && expReceiptBody.textContent.includes('Inactive marka Public la yahay')) {
+        expReceiptBody.innerHTML = `<p class="italic text-slate-400">Diiwaangeli qarash si warqadda qarash bixintu (Voucher) u soo baxdo.</p>`;
+      }
+
       if (homePosBtn) {
         if (isLoggedIn) {
           homePosBtn.disabled = false;
@@ -1711,6 +2000,22 @@
           homePosBtn.title = 'Inactive (Public) — Fadlan gal (Login) si aad u isticmaasho';
           homePosBtn.innerHTML = '&#128274; Bixinta Lacagta (POS)';
           homePosBtn.className = 'px-5 py-3 rounded-xl bg-white/25 text-white/60 border border-white/20 font-extrabold text-sm cursor-not-allowed select-none transition';
+        }
+      }
+
+      if (homeExpBtn) {
+        if (isLoggedIn) {
+          homeExpBtn.disabled = false;
+          homeExpBtn.onclick = () => switchTab('expenses');
+          homeExpBtn.title = 'Fur Bogga Qarash Bixinta';
+          homeExpBtn.innerHTML = '&#128184; Qarash Bixinta';
+          homeExpBtn.className = 'px-5 py-3 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-extrabold text-sm shadow transition cursor-pointer';
+        } else {
+          homeExpBtn.disabled = true;
+          homeExpBtn.onclick = null;
+          homeExpBtn.title = 'Inactive (Public) — Fadlan gal (Login) User ama Admin';
+          homeExpBtn.innerHTML = '&#128274; Qarash Bixinta';
+          homeExpBtn.className = 'px-5 py-3 rounded-xl bg-white/25 text-white/60 border border-white/20 font-extrabold text-sm cursor-not-allowed select-none transition';
         }
       }
 
@@ -1750,6 +2055,8 @@
 
       renderAchievements();
       renderMembersLedger();
+      renderExpensesLedger();
+      renderExpenseCategoryBreakdown();
       renderContactMessages();
       if (isAdmin) renderAdminUsersTable();
     }
@@ -2080,7 +2387,6 @@
       const month = document.getElementById('reg-month').value;
       const regDate = document.getElementById('reg-date').value;
 
-      // Ka hortagga duplicate: Magaca ama Telefonka hal mar uun baa la diiwaangelinayaa
       const duplicateByPhone = membersList.find(m => normalizePhone(m.phone) === phone);
       if (duplicateByPhone) {
         showToast(`Telefonkan (${phone}) waxaa horay ugu diiwaangashan ${duplicateByPhone.name} (${duplicateByPhone.serialNumber}). Duplicate lama ogola!`, 'error');
@@ -2610,6 +2916,217 @@
       `).join('');
     }
 
+    // ==================== QARASH BIXINTA (EXPENSES FROM REVENUE) ====================
+    function getTreasurySummary() {
+      const totalIncome = paymentsList.reduce((sum, p) => sum + (parseFloat(p.amount) || 0), 0);
+      const totalExpenses = expensesList.reduce((sum, ex) => sum + (parseFloat(ex.amount) || 0), 0);
+      const netBalance = totalIncome - totalExpenses;
+      return { totalIncome, totalExpenses, netBalance };
+    }
+
+    function getNextExpenseVoucherString() {
+      let maxNum = 0;
+      expensesList.forEach(ex => {
+        const match = String(ex.voucherNumber || '').match(/(\d+)$/);
+        if (match) {
+          const n = parseInt(match[1], 10);
+          if (n > maxNum) maxNum = n;
+        }
+      });
+      return `EXP-${String(maxNum + 1).padStart(4, '0')}`;
+    }
+
+    function updateNextExpenseVoucher() {
+      const el = document.getElementById('exp-voucher-preview');
+      if (el) el.textContent = getNextExpenseVoucherString();
+    }
+
+    function setDefaultExpenseDate() {
+      const dateEl = document.getElementById('exp-date');
+      if (dateEl && !dateEl.value) {
+        dateEl.value = new Date().toISOString().split('T')[0];
+      }
+    }
+
+    window.handleRecordExpense = async function(e) {
+      e.preventDefault();
+      if (currentRole === 'Public') {
+        showToast('Bogga Qarash Bixinta waa Inactive marka Public la yahay — fadlan gal (Login) User ama Admin.', 'warning');
+        openLoginModal();
+        return;
+      }
+
+      const category = document.getElementById('exp-category').value;
+      const amount = parseFloat(document.getElementById('exp-amount').value) || 0;
+      const title = document.getElementById('exp-title').value.trim();
+      const recipient = document.getElementById('exp-recipient').value.trim();
+      const month = document.getElementById('exp-month').value;
+      const expenseDate = document.getElementById('exp-date').value;
+      const notes = document.getElementById('exp-notes').value.trim();
+
+      if (amount <= 0) {
+        showToast('Fadlan geli qaddar qarash ah oo ka weyn eber.', 'error');
+        return;
+      }
+
+      const { netBalance } = getTreasurySummary();
+      if (amount > netBalance) {
+        showToast(`Haraaga daqliga ee khasnadda ($${netBalance.toFixed(2)}) kuma filna qarashkan ($${amount.toFixed(2)})!`, 'error');
+        return;
+      }
+
+      const voucherNumber = getNextExpenseVoucherString();
+      const recordedBy = authenticatedAccount?.name || authenticatedAccount?.username || currentRole;
+
+      await dbPushRecord(
+        'sedmaal_expenses',
+        {
+          voucherNumber,
+          category,
+          amount,
+          title,
+          recipient,
+          month,
+          expenseDate,
+          notes,
+          recordedBy,
+          createdAt: new Date().toISOString()
+        },
+        expensesList,
+        (a, b) => String(b.createdAt || '').localeCompare(String(a.createdAt || ''))
+      );
+
+      const updatedTreasury = getTreasurySummary();
+
+      const receiptEl = document.getElementById('expense-receipt-body');
+      if (receiptEl) {
+        receiptEl.innerHTML = `
+          <div class="flex justify-between"><span>Voucher:</span><strong class="font-mono text-rose-700">${escapeHtml(voucherNumber)}</strong></div>
+          <div class="flex justify-between"><span>Nooca Qarashka:</span><strong class="text-slate-900">${escapeHtml(category)}</strong></div>
+          <div class="flex justify-between"><span>Ujeedada / Sheyga:</span><strong class="text-slate-900">${escapeHtml(title)}</strong></div>
+          <div class="flex justify-between"><span>Qofka / Meesha La Siiyay:</span><strong class="text-slate-900">${escapeHtml(recipient)}</strong></div>
+          <div class="flex justify-between"><span>Bisha &amp; Taariikhda:</span><strong class="text-slate-900">${escapeHtml(month)} (${escapeHtml(expenseDate)})</strong></div>
+          <div class="flex justify-between"><span>Diyaariyay:</span><strong class="text-slate-900">${escapeHtml(recordedBy)}</strong></div>
+          <div class="flex justify-between"><span>Qarashka Hadda Baxay:</span><strong class="text-rose-700">-$${amount.toFixed(2)}</strong></div>
+          <div class="flex justify-between border-t border-slate-100 pt-2"><span>Haraaga Daqliga ee Khasnadda:</span><strong class="text-sky-900">$${updatedTreasury.netBalance.toFixed(2)}</strong></div>
+        `;
+      }
+
+      document.getElementById('exp-amount').value = '';
+      document.getElementById('exp-title').value = '';
+      document.getElementById('exp-recipient').value = '';
+      document.getElementById('exp-notes').value = '';
+      refreshAllViews();
+      showToast(`Qarash dhan $${amount.toFixed(2)} (${voucherNumber}) si guul leh ayaa looga jaray daqliga.`);
+    };
+
+    window.deleteExpenseRecord = function(expenseId, voucherNumber) {
+      if (currentRole !== 'Admin') {
+        showToast('Kaliya Admin ayaa tirtiri kara qarash diiwaangashan.', 'error');
+        return;
+      }
+      openConfirmModal('Tirtir Qarashka', `Ma hubtaa inaad tirtirto qarashka "${voucherNumber}"? Lacagtu waxay dib ugu noqonaysaa haraaga daqliga.`, async () => {
+        await dbRemoveRecord('sedmaal_expenses', expenseId, expensesList);
+        refreshAllViews();
+        showToast(`Qarashka "${voucherNumber}" waa la tirtiray.`);
+      });
+    };
+
+    function renderExpenseCategoryBreakdown() {
+      const box = document.getElementById('expense-category-breakdown');
+      if (!box) return;
+      const isLoggedIn = currentRole === 'Admin' || currentRole === 'User';
+      if (!isLoggedIn) {
+        box.innerHTML = `<p class="text-slate-400 italic">Fadlan gal (Login) si aad u aragto qaybaha qarashaadka.</p>`;
+        return;
+      }
+      if (expensesList.length === 0) {
+        box.innerHTML = `<p class="text-slate-400 italic">Weli qarash lama diiwaangelin.</p>`;
+        return;
+      }
+
+      const totalsByCat = {};
+      expensesList.forEach(ex => {
+        const cat = ex.category || 'Qarash Kale oo Guud';
+        totalsByCat[cat] = (totalsByCat[cat] || 0) + (parseFloat(ex.amount) || 0);
+      });
+
+      const entries = Object.entries(totalsByCat).sort((a, b) => b[1] - a[1]);
+      box.innerHTML = entries.map(([cat, sum]) => `
+        <div class="flex items-center justify-between py-1.5 border-b border-slate-100 last:border-0">
+          <span class="font-semibold text-slate-700">${escapeHtml(cat)}</span>
+          <span class="font-extrabold text-rose-700">$${sum.toFixed(2)}</span>
+        </div>
+      `).join('');
+    }
+
+    window.renderExpensesLedger = function() {
+      const tbody = document.getElementById('expenses-table-body');
+      if (!tbody) return;
+
+      const isLoggedIn = currentRole === 'Admin' || currentRole === 'User';
+      const { netBalance } = getTreasurySummary();
+
+      if (!isLoggedIn) {
+        const setTxt = (id, v) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = v;
+        };
+        setTxt('exp-filter-count', '—');
+        setTxt('exp-filter-sum', '$0.00');
+        setTxt('exp-filter-net', '$0.00');
+        tbody.innerHTML = `<tr><td colspan="8" class="px-4 py-8 text-center text-slate-500 font-semibold">&#128274; Diiwaanka Qarashaadka waa Inactive marka Public la yahay. Fadlan gal (Login) User ama Admin.</td></tr>`;
+        return;
+      }
+
+      const queryText = (document.getElementById('exp-search-input')?.value || '').trim().toLowerCase();
+      const catFilter = document.getElementById('exp-category-filter')?.value || 'ALL';
+      const monthFilter = document.getElementById('exp-month-filter')?.value || 'ALL';
+
+      const filtered = expensesList.filter(ex => {
+        const matchesCat = catFilter === 'ALL' || ex.category === catFilter;
+        const matchesMonth = monthFilter === 'ALL' || ex.month === monthFilter;
+        const haystack = `${ex.voucherNumber || ''} ${ex.category || ''} ${ex.title || ''} ${ex.recipient || ''} ${ex.notes || ''}`.toLowerCase();
+        const matchesQuery = !queryText || haystack.includes(queryText);
+        return matchesCat && matchesMonth && matchesQuery;
+      });
+
+      const sumFiltered = filtered.reduce((sum, ex) => sum + (parseFloat(ex.amount) || 0), 0);
+
+      const setTxt = (id, v) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = v;
+      };
+      setTxt('exp-filter-count', String(filtered.length));
+      setTxt('exp-filter-sum', `$${sumFiltered.toFixed(2)}`);
+      setTxt('exp-filter-net', `$${netBalance.toFixed(2)}`);
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="8" class="px-4 py-8 text-center text-slate-400">Wax qarash ah lagama helin diiwaanka.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(ex => `
+        <tr class="hover:bg-slate-50/80">
+          <td class="px-3.5 py-3 font-mono text-xs font-extrabold text-rose-800">${escapeHtml(ex.voucherNumber || '')}</td>
+          <td class="px-3.5 py-3 font-semibold text-slate-800">${escapeHtml(ex.category || '')}</td>
+          <td class="px-3.5 py-3">
+            <div class="font-bold text-slate-900">${escapeHtml(ex.title || '')}</div>
+            ${ex.notes ? `<div class="text-[11px] text-slate-500">${escapeHtml(ex.notes)}</div>` : ''}
+          </td>
+          <td class="px-3.5 py-3 text-slate-700">${escapeHtml(ex.recipient || '')}</td>
+          <td class="px-3.5 py-3 text-slate-700">${escapeHtml(ex.month || '')} <span class="text-xs text-slate-400">(${escapeHtml(ex.expenseDate || '')})</span></td>
+          <td class="px-3.5 py-3 text-xs font-semibold text-slate-600">${escapeHtml(ex.recordedBy || '')}</td>
+          <td class="px-3.5 py-3 text-right font-extrabold text-rose-700">-$${(parseFloat(ex.amount) || 0).toFixed(2)}</td>
+          <td class="px-3.5 py-3 text-center whitespace-nowrap">
+            ${currentRole === 'Admin'
+              ? `<button type="button" onclick="deleteExpenseRecord('${ex.id}', '${escapeJs(ex.voucherNumber || '')}')" class="px-2.5 py-1 rounded-lg bg-red-100 hover:bg-red-200 text-red-700 text-xs font-bold cursor-pointer">Tirtir</button>`
+              : `<span class="text-[11px] text-slate-400">Keydsan</span>`}
+          </td>
+        </tr>
+      `).join('');
+    };
+
     // Contact Messages
     window.handleSendContactMessage = async function(e) {
       e.preventDefault();
@@ -2652,9 +3169,8 @@
     // KPIs Calculation
     function updateKPIs() {
       const totalMembers = membersList.length;
-      const totalPaid = paymentsList.reduce((sum, p) => sum + (parseFloat(p.amount) || 0), 0);
+      const { totalIncome, totalExpenses, netBalance } = getTreasurySummary();
       const totalUnpaidDue = membersList.reduce((sum, m) => sum + getMemberAccountSummary(m).due, 0);
-      const totalProjects = achievementsList.length;
       const totalBilled = billingsList.reduce((sum, b) => sum + (parseFloat(b.amount) || 0), 0);
 
       const setKpi = (id, val) => {
@@ -2662,10 +3178,16 @@
         if (el) el.textContent = val;
       };
       setKpi('kpi-total-members', String(totalMembers));
-      setKpi('kpi-total-paid', `$${totalPaid.toFixed(2)}`);
+      setKpi('kpi-total-paid', `$${totalIncome.toFixed(2)}`);
+      setKpi('kpi-total-expenses', `$${totalExpenses.toFixed(2)}`);
+      setKpi('kpi-net-balance', `$${netBalance.toFixed(2)}`);
       setKpi('kpi-total-due', `$${totalUnpaidDue.toFixed(2)}`);
-      setKpi('kpi-total-projects', String(totalProjects));
       setKpi('total-billed-badge', `$${totalBilled.toFixed(2)}`);
+
+      // Expenses Page Treasury KPIs
+      setKpi('exp-kpi-income', `$${totalIncome.toFixed(2)}`);
+      setKpi('exp-kpi-spent', `$${totalExpenses.toFixed(2)}`);
+      setKpi('exp-kpi-balance', `$${netBalance.toFixed(2)}`);
     }
 
     // Export / Import / Backup (Admin Only)
@@ -2707,6 +3229,17 @@
       showToast('Xogta lacagaha waxaa loo dhoofiyay CSV/Excel.');
     };
 
+    window.exportExpensesCSV = function() {
+      if (currentRole !== 'Admin') return;
+      const headers = ['Voucher', 'NoocaQarashka', 'Ujeedada', 'QofkaMeesha', 'Bisha', 'Taariikhda', 'Qaddarka', 'Diyaariyay', 'Faahfaahin'];
+      const rows = expensesList.map(ex => [
+        ex.voucherNumber, ex.category, ex.title, ex.recipient, ex.month, ex.expenseDate,
+        (parseFloat(ex.amount) || 0).toFixed(2), ex.recordedBy, ex.notes || ''
+      ].map(v => `"${String(v ?? '').replace(/"/g, '""')}"`).join(','));
+      triggerDownload('sedmaal_qarashaadka.csv', [headers.join(','), ...rows].join('\n'), 'text/csv;charset=utf-8;');
+      showToast('Xogta qarashaadka waxaa loo dhoofiyay CSV/Excel.');
+    };
+
     window.downloadFullBackupJSON = function() {
       if (currentRole !== 'Admin') return;
       const backup = {
@@ -2715,6 +3248,7 @@
         members: membersList,
         billings: billingsList,
         payments: paymentsList,
+        expenses: expensesList,
         achievements: achievementsList,
         messages: messagesList
       };
@@ -2815,6 +3349,12 @@
           }
           for (const p of (data.payments || [])) {
             await dbPushRecord('sedmaal_payments', p, paymentsList);
+          }
+          for (const ex of (data.expenses || [])) {
+            const existsExp = expensesList.some(existing => existing.voucherNumber && existing.voucherNumber === ex.voucherNumber);
+            if (!existsExp && ex.title) {
+              await dbPushRecord('sedmaal_expenses', ex, expensesList);
+            }
           }
           for (const a of (data.achievements || [])) {
             if (a.title) {
@@ -2917,6 +3457,17 @@
       }, () => {});
       unsubscribers.push(() => off(paymentsRef));
 
+      const expensesRef = ref(rtdb, rtdbPath('sedmaal_expenses'));
+      onValue(expensesRef, (snap) => {
+        if (snap.exists()) {
+          expensesList = mergeRemoteWithLocal(snapshotToList(snap), expensesList)
+            .sort((a, b) => String(b.createdAt || '').localeCompare(String(a.createdAt || '')));
+          saveLocalSnapshot();
+          refreshAllViews();
+        }
+      }, () => {});
+      unsubscribers.push(() => off(expensesRef));
+
       const achRef = ref(rtdb, rtdbPath('sedmaal_achievements'));
       onValue(achRef, (snap) => {
         if (snap.exists()) {
@@ -2984,6 +3535,7 @@
     async function initApp() {
       loadLocalSnapshot();
       setDefaultRegDate();
+      setDefaultExpenseDate();
       updateFirebaseConfigBadge();
       updateAuthHeaderUI();
       refreshAllViews();
